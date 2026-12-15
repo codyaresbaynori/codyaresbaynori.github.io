@@ -177,18 +177,69 @@ footer.civic-footer{padding-top:clamp(44px,5vw,66px)}
 /* Seamless full-bleed ornament rails. Center artwork is transparent around the bands. */
 body.home .hero{border-bottom-color:transparent}
 footer.civic-footer{border-top-color:transparent}
-body.home .hero-ornament{--ornament-core:clamp(245px,26vw,350px);width:100%;height:calc(var(--ornament-core) * 98 / 520);aspect-ratio:auto;isolation:isolate}
-body.home .hero-ornament>img:first-child{position:absolute;left:50%;top:0;transform:translateX(-50%);width:var(--ornament-core);height:100%;object-fit:contain;filter:none;z-index:1}
-body.home .hero-ornament .ornament-star{width:calc(var(--ornament-core) * .18);z-index:3}
-body.home .hero-ornament::before,body.home .hero-ornament::after,.civic-footer .footer-ornament::before,.civic-footer .footer-ornament::after{content:"";position:absolute;inset:0;pointer-events:none}
-body.home .hero-ornament::before{background:linear-gradient(to bottom,transparent 0.0000%,transparent 72.4490%,#382b1a 72.4490%,#382b1a 73.0612%,#d9b56a 73.0612%,#d9b56a 75.9184%,#172536 75.9184%,#172536 78.0357%,#f1d596 78.0357%,#f1d596 79.1071%,#172536 79.1071%,#172536 95.9184%,transparent 95.9184%,transparent 100.0000%);z-index:0}
-body.home .hero-ornament::after{background:linear-gradient(to bottom,transparent 0.0000%,transparent 91.4796%,#f2d89a 91.4796%,#f2d89a 92.1939%,transparent 92.1939%,transparent 92.6020%,#e5c98b 92.6020%,#d9b56a 93.8776%,#a57c3b 95.1531%,#78562d 95.1531%,#78562d 96.9388%,transparent 96.9388%,transparent 100.0000%);z-index:2}
+:is(body.home,body.interior,body.archive-page) .hero-ornament{--ornament-core:clamp(245px,26vw,350px);width:100%;height:calc(var(--ornament-core) * 98 / 520);aspect-ratio:auto;isolation:isolate}
+:is(body.home,body.interior,body.archive-page) .hero-ornament>img:first-child{position:absolute;left:50%;top:0;transform:translateX(-50%);width:var(--ornament-core);height:100%;object-fit:contain;filter:none;z-index:1}
+:is(body.home,body.interior,body.archive-page) .hero-ornament .ornament-star{width:calc(var(--ornament-core) * .18);z-index:3}
+:is(body.home,body.interior,body.archive-page) .hero-ornament::before,:is(body.home,body.interior,body.archive-page) .hero-ornament::after,.civic-footer .footer-ornament::before,.civic-footer .footer-ornament::after{content:"";position:absolute;inset:0;pointer-events:none}
+:is(body.home,body.interior,body.archive-page) .hero-ornament::before{background:linear-gradient(to bottom,transparent 0.0000%,transparent 72.4490%,#382b1a 72.4490%,#382b1a 73.0612%,#d9b56a 73.0612%,#d9b56a 75.9184%,#172536 75.9184%,#172536 78.0357%,#f1d596 78.0357%,#f1d596 79.1071%,#172536 79.1071%,#172536 95.9184%,transparent 95.9184%,transparent 100.0000%);z-index:0}
+:is(body.home,body.interior,body.archive-page) .hero-ornament::after{background:linear-gradient(to bottom,transparent 0.0000%,transparent 91.4796%,#f2d89a 91.4796%,#f2d89a 92.1939%,transparent 92.1939%,transparent 92.6020%,#e5c98b 92.6020%,#d9b56a 93.8776%,#a57c3b 95.1531%,#78562d 95.1531%,#78562d 96.9388%,transparent 96.9388%,transparent 100.0000%);z-index:2}
 .civic-footer .footer-ornament{--ornament-core:clamp(280px,38vw,500px);width:100%;height:calc(var(--ornament-core) * 134 / 600);aspect-ratio:auto;isolation:isolate}
 .civic-footer .footer-ornament img{position:absolute;left:50%;top:0;transform:translateX(-50%);width:var(--ornament-core);height:100%;object-fit:contain;z-index:1}
 .civic-footer .footer-ornament::before{background-image:linear-gradient(to bottom,transparent 0.0000%,transparent 47.6866%,#d9b56a 47.6866%,#d9b56a 49.3284%,transparent 49.3284%,transparent 50.6716%,#e5c98b 50.6716%,#e5c98b 52.3134%,transparent 52.3134%,transparent 100.0000%),linear-gradient(to bottom,transparent 0%,transparent 82.0149%,#f2d89a 82.0149%,#d9b56a 82.8358%,#b18a45 83.5821%,#78562d 83.5821%,#78562d 84.7015%,transparent 84.7015%,transparent 100%);z-index:0}
 .civic-footer .footer-ornament::after{z-index:2;background-image:linear-gradient(to bottom,transparent 0%,transparent 87.2388%,#f2d89a 87.2388%,#d9b56a 88.0597%,#b18a45 88.8060%,#78562d 88.8060%,#78562d 89.9254%,transparent 89.9254%,transparent 100%),linear-gradient(to bottom,transparent 0%,transparent 92.4627%,#f2d89a 92.4627%,#d9b56a 93.2836%,#b18a45 94.0299%,#78562d 94.0299%,#78562d 95.1493%,transparent 95.1493%,transparent 100%);background-size:100% 100%;background-repeat:no-repeat}
-@media(max-width:620px){body.home .hero-ornament{--ornament-core:min(235px,76vw)}.civic-footer .footer-ornament{--ornament-core:min(285px,90vw)}}
+@media(max-width:620px){:is(body.home,body.interior,body.archive-page) .hero-ornament{--ornament-core:min(235px,76vw)}.civic-footer .footer-ornament{--ornament-core:min(285px,90vw)}}
 
 /* Fine-line refinement and integrated Capitol belt buckle. */
-body.home .hero-ornament>img:first-child,.civic-footer .footer-ornament img{left:calc(50% - var(--ornament-core) / 2);transform:none;image-rendering:auto}
-body.home .hero-ornament .ornament-star{filter:drop-shadow(0 1px 1px #39250a80);image-rendering:auto}
+:is(body.home,body.interior,body.archive-page) .hero-ornament>img:first-child,.civic-footer .footer-ornament img{left:calc(50% - var(--ornament-core) / 2);transform:none;image-rendering:auto}
+:is(body.home,body.interior,body.archive-page) .hero-ornament .ornament-star{filter:drop-shadow(0 1px 1px #39250a80);image-rendering:auto}
+
+/* Sitewide visual identity: quieter interior thresholds, consistent masthead, printable CV. */
+body.interior .subpage,body.archive-page .archive-header{position:relative;isolation:isolate;overflow:visible;z-index:1;background:var(--deco-dark);color:var(--deco-paper);border-bottom:3px solid transparent}
+body.interior .subpage .page-title,body.archive-page .archive-header .page-title{padding-bottom:48px}
+body.interior .subpage .hero-rule,body.archive-page .archive-header .hero-rule{width:min(280px,60%);height:1px;background:linear-gradient(90deg,#c9a84c 0 44%,#a55c51 44% 56%,#c9a84c 56% 100%)}
+:is(body.interior,body.archive-page) .hero-ornament{--ornament-core:clamp(190px,21vw,280px);bottom:-3px}
+:is(body.interior,body.archive-page) .hero-ornament .ornament-star{height:auto;aspect-ratio:1;bottom:-9px}
+body.archive-page .archive-header .masthead{position:relative;top:auto;width:min(1360px,calc(100% - 80px));height:auto;min-height:64px;margin:0 auto;padding:10px 0;display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:20px}
+body.archive-page .archive-header nav ul{display:flex;list-style:none;gap:clamp(14px,2.6vw,38px);margin:0;padding:0}
+body.archive-page .archive-header nav a{font-family:var(--deco-serif);font-size:15px;color:var(--deco-paper);text-decoration:none;line-height:1.35;display:inline-block;padding:5px 0}
+body.archive-page .archive-header nav a:hover{color:#e8d5a3;text-decoration:underline}
+body.archive-page .archive-header .nav-toggle{display:none;background:none;border:1px solid var(--deco-gold);color:var(--deco-paper);font:inherit;padding:5px 12px;cursor:pointer}
+body.archive-page .archive-header .page-title{width:min(1120px,calc(100% - 80px));max-width:none;margin:auto;padding-top:32px}
+body.archive-page .archive-header h1{font-size:clamp(34px,4vw,50px);line-height:1.2;margin:0;font-weight:400}
+body.archive-page .archive-header .hero-copy{color:#e8d5a3;font-size:16px;line-height:1.65}
+body.archive-page .archive-header .eyebrow{margin-bottom:8px}
+body.archive-page .archive-header .hero-rule{margin:13px 0}
+body.archive-page .archive>.wrap{max-width:1120px}
+body.archive-page .archive-head h2,body.interior h2{font-family:var(--deco-display)}
+body.archive-page .filter:focus-visible,body.archive-page .archive-header a:focus-visible,body.archive-page .nav-toggle:focus-visible{outline:2px solid #b7944f;outline-offset:4px}
+@media screen{
+body.cv-page h1{font-family:var(--deco-display);font-weight:400;color:var(--deco-dark)}
+body.cv-page .cv-head{margin-bottom:28px}
+body.cv-page main{padding-top:36px}
+body.cv-page section{margin-top:27px}
+body.cv-page .actions button.btn{background:var(--deco-oxblood);border-color:#c9a84c;color:#fff1d2}
+body.cv-page .actions button.btn:hover{background:#843535}
+body.cv-page .contact a{color:var(--deco-oxblood)}
+}
+body.confirmation-page{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:var(--deco-ivory);color:var(--deco-dark);font:16px/1.7 var(--deco-serif)}
+.confirmation-card{box-sizing:border-box;width:min(620px,calc(100% - 40px));padding:36px;text-align:center;border:1px solid #b7944f;background:var(--deco-dark);color:var(--deco-ivory);box-shadow:inset 0 0 0 4px var(--deco-dark),inset 0 0 0 5px #b7944f}
+.confirmation-card img{display:block;width:130px;max-width:100%;height:auto;margin:0 auto;background:none;padding:0}
+.confirmation-card .confirmation-rule{width:75px;height:1px;background:#c9a84c;margin:20px auto}
+.confirmation-card h1{font-family:var(--deco-display);font-weight:400;font-size:clamp(29px,4vw,35px);line-height:1.25}
+.confirmation-card a{color:#e8d5a3;text-underline-offset:4px}
+.confirmation-card p{margin:16px 0}
+@media(max-width:850px){body.archive-page .archive-header .masthead,body.archive-page .archive-header .page-title{width:calc(100% - 44px)}}
+@media(max-width:620px){
+body.archive-page .archive-header .masthead,body.archive-page .archive-header .page-title{width:calc(100% - 36px)}
+body.archive-page .archive-header .masthead{min-height:56px;padding:8px 0}
+body.archive-page .archive-header .nav-toggle{display:block}
+body.archive-page .archive-header nav{display:none;position:absolute;top:100%;left:0;right:0;padding:12px 20px;background:var(--deco-dark);border:1px solid #b7944f;z-index:100}
+body.archive-page .archive-header .masthead.open nav{display:block}
+body.archive-page .archive-header nav ul{flex-direction:column;gap:8px}
+body.archive-page .archive-header .page-title{padding-top:24px;padding-bottom:38px}
+body.interior .subpage .page-title{padding-bottom:38px}
+:is(body.interior,body.archive-page) .hero-ornament{--ornament-core:min(190px,68vw);bottom:-2px}
+:is(body.interior,body.archive-page) .hero-ornament .ornament-star{bottom:-7px}
+body.cv-page main{padding-top:28px}
+.confirmation-card{padding:27px 20px}
+}
