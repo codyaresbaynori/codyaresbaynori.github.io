@@ -155,3 +155,14 @@ body.cv-page .date,body.cv-page .sub{font-size:15px}
 body.cv-page{font-size:16px}
 @media(max-width:620px){body.home .hero h1{font-size:clamp(32px,8vw,48px)}body.home .tagline{font-size:15px}body.home .quote{font-size:15px}}
 @media print{body.cv-page{font-size:11pt}body.cv-page .date,body.cv-page .sub{font-size:9.5pt}body.cv-page h1{font-size:25pt}}
+
+/* Dimensional ornaments, drawn as scalable metallic reliefs. */
+body.home .hero{overflow:visible;z-index:1}
+body.home .hero-ornament{width:clamp(245px,29vw,380px);height:auto;aspect-ratio:520/98;bottom:-3px;z-index:4}
+body.home .hero-ornament>img:first-child{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 2px 1px #060b12b0)}
+body.home .hero-ornament .ornament-star{width:clamp(45px,4.4vw,60px);height:auto;aspect-ratio:1;bottom:-8px;filter:drop-shadow(0 2px 1px #39250a) drop-shadow(0 0 1px #fff0b0)}
+body.home .hero-content{padding-bottom:85px}
+.civic-footer .footer-ornament{width:clamp(280px,32vw,420px);height:auto;aspect-ratio:600/134;top:0;transform:translate(-50%,-61.2%)}
+.civic-footer .footer-ornament img{width:100%;height:100%;object-fit:contain}
+footer.civic-footer{padding-top:clamp(43px,4vw,59px)}
+@media(max-width:620px){body.home .hero-ornament{width:235px;bottom:-2px}body.home .hero-ornament .ornament-star{width:43px;bottom:-6px}body.home .hero-content{padding-bottom:68px}.civic-footer .footer-ornament{width:270px}footer.civic-footer{padding-top:38px}}
