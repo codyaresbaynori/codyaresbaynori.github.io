@@ -166,3 +166,10 @@ body.home .hero-content{padding-bottom:85px}
 .civic-footer .footer-ornament img{width:100%;height:100%;object-fit:contain}
 footer.civic-footer{padding-top:clamp(43px,4vw,59px)}
 @media(max-width:620px){body.home .hero-ornament{width:235px;bottom:-2px}body.home .hero-ornament .ornament-star{width:43px;bottom:-6px}body.home .hero-content{padding-bottom:68px}.civic-footer .footer-ornament{width:270px}footer.civic-footer{padding-top:38px}}
+
+/* Reference-mockup proportions: raised fan and a footer relief straddling its border. */
+body.home .hero-ornament{width:clamp(245px,26vw,350px);bottom:-3px}
+body.home .hero-ornament .ornament-star{width:18%;bottom:-13px}
+.civic-footer .footer-ornament{width:clamp(280px,38vw,500px);transform:translate(-50%,-48.5%)}
+footer.civic-footer{padding-top:clamp(44px,5vw,66px)}
+@media(max-width:620px){body.home .hero-ornament{width:min(235px,76vw);bottom:-2px}body.home .hero-ornament .ornament-star{bottom:-9px}.civic-footer .footer-ornament{width:min(285px,90vw)}footer.civic-footer{padding-top:42px}}
