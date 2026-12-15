@@ -4,11 +4,11 @@
  <linearGradient id="lacquer" x1="0" y1="0" x2=".45" y2="1"><stop stop-color="#29394b"/><stop offset=".52" stop-color="#172536"/><stop offset="1" stop-color="#101a28"/></linearGradient>
  <linearGradient id="glint" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f8e4ad"/><stop offset="1" stop-color="#a58043"/></linearGradient>
 </defs>
-<!-- The stepped wings and raised central fan follow the approved mockup silhouette. -->
-<path d="M0 94V73H113V54H198L260 9L322 54H407V73H520V94Z" fill="#101824"/>
-<path d="M0 94V73H113V54H198L260 9L322 54H407V73H520V94Z" fill="url(#lacquer)"/>
-<path d="M0 73H113V54H198L260 9L322 54H407V73H520" stroke="#382b1a" stroke-width="4"/><path d="M0 73H113V54H198L260 9L322 54H407V73H520" stroke="url(#brass)" stroke-width="2.6"/>
-<path d="M0 77H117V58H198M322 58H403V77H520" stroke="#f1d596" stroke-width=".7" opacity=".8"/>
+<!-- Only the raised center is painted here; the continuous rails are drawn once in CSS. -->
+<path d="M113 94V54H198L260 9L322 54H407V94Z" fill="#172536"/>
+<path d="M113 74V54H198L260 9L322 54H407V74" stroke="#382b1a" stroke-width="4"/>
+<path d="M113 73V54H198L260 9L322 54H407V73" stroke="#d9b56a" stroke-width="2.6"/>
+<path d="M117 77V58H198M322 58H403V77" stroke="#f1d596" stroke-width=".7"/>
 <g stroke="url(#brass)" stroke-width="1.5" stroke-linejoin="round">
  <path d="M5 76L260 94L115 56L260 94L146 56L260 94L177 56L260 94" />
  <path d="M515 76L260 94L405 56L260 94L374 56L260 94L343 56L260 94"/>
@@ -18,5 +18,4 @@
 <path d="M260 10L224 21L182 43L260 93L338 43L296 21Z" stroke="#ebce8c" stroke-width=".65" opacity=".75"/>
 <g fill="#6a7b91" opacity=".13"><path d="M260 10L260 92L224 21Z"/><path d="M260 92L203 33L182 43Z"/><path d="M260 10L296 21L260 92Z"/><path d="M260 92L317 33L338 43Z"/></g>
 <g stroke="url(#glint)" stroke-width="1.45" stroke-linecap="round"><path d="M260 11V91M224 21L260 91M203 33L260 91M296 21L260 91M317 33L260 91"/></g>
-<path d="M0 93H245M275 93H520" stroke="#7c592c" stroke-width="4"/><path d="M0 92H245M275 92H520" stroke="url(#brass)" stroke-width="2.5"/><path d="M0 90H241M279 90H520" stroke="#f2d89a" stroke-width=".65"/>
 </svg>
