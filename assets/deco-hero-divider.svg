@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 98" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 98" fill="none" shape-rendering="geometricPrecision">
 <defs>
  <linearGradient id="brass" x1="0" y1="0" x2=".25" y2="1"><stop stop-color="#f8e5ae"/><stop offset=".28" stop-color="#d9b56a"/><stop offset=".54" stop-color="#a57c3b"/><stop offset=".77" stop-color="#f3d998"/><stop offset="1" stop-color="#b18a45"/></linearGradient>
  <linearGradient id="lacquer" x1="0" y1="0" x2=".45" y2="1"><stop stop-color="#29394b"/><stop offset=".52" stop-color="#172536"/><stop offset="1" stop-color="#101a28"/></linearGradient>
@@ -7,15 +7,15 @@
 <!-- Only the raised center is painted here; the continuous rails are drawn once in CSS. -->
 <path d="M113 94V54H198L260 9L322 54H407V94Z" fill="#172536"/>
 <path d="M113 74V54H198L260 9L322 54H407V74" stroke="#382b1a" stroke-width="4"/>
-<path d="M113 73V54H198L260 9L322 54H407V73" stroke="#d9b56a" stroke-width="2.6"/>
-<path d="M117 77V58H198M322 58H403V77" stroke="#f1d596" stroke-width=".7"/>
-<g stroke="url(#brass)" stroke-width="1.5" stroke-linejoin="round">
+<path d="M113 73V54H198L260 9L322 54H407V73" stroke="#d9b56a" stroke-width="2.8"/>
+<path d="M117 77V58H198M322 58H403V77" stroke="#f1d596" stroke-width="1.05"/>
+<g stroke="url(#brass)" stroke-width="1.85" stroke-linejoin="round">
  <path d="M5 76L260 94L115 56L260 94L146 56L260 94L177 56L260 94" />
  <path d="M515 76L260 94L405 56L260 94L374 56L260 94L343 56L260 94"/>
 </g>
 <path d="M260 7L222 18L177 42L260 97L343 42L298 18Z" fill="#101924" stroke="#574021" stroke-width="4" stroke-linejoin="miter"/>
-<path d="M260 7L222 18L177 42L260 97L343 42L298 18Z" fill="url(#lacquer)" stroke="url(#brass)" stroke-width="2.6" stroke-linejoin="miter"/>
-<path d="M260 10L224 21L182 43L260 93L338 43L296 21Z" stroke="#ebce8c" stroke-width=".65" opacity=".75"/>
+<path d="M260 7L222 18L177 42L260 97L343 42L298 18Z" fill="url(#lacquer)" stroke="url(#brass)" stroke-width="2.8" stroke-linejoin="miter"/>
+<path d="M260 10L224 21L182 43L260 93L338 43L296 21Z" stroke="#ebce8c" stroke-width="1.05" opacity=".75"/>
 <g fill="#6a7b91" opacity=".13"><path d="M260 10L260 92L224 21Z"/><path d="M260 92L203 33L182 43Z"/><path d="M260 10L296 21L260 92Z"/><path d="M260 92L317 33L338 43Z"/></g>
-<g stroke="url(#glint)" stroke-width="1.45" stroke-linecap="round"><path d="M260 11V91M224 21L260 91M203 33L260 91M296 21L260 91M317 33L260 91"/></g>
+<g stroke="url(#glint)" stroke-width="1.8" stroke-linecap="round"><path d="M260 11V91M224 21L260 91M203 33L260 91M296 21L260 91M317 33L260 91"/></g>
 </svg>
