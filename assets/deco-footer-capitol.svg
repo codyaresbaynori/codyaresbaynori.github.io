@@ -6,12 +6,10 @@
  <radialGradient id="dome" cx=".38" cy=".22" r=".82"><stop stop-color="#f6e1aa"/><stop offset=".55" stop-color="#d9b676"/><stop offset="1" stop-color="#9c7139"/></radialGradient>
  <linearGradient id="pillar"><stop stop-color="#98703a"/><stop offset=".3" stop-color="#eed7a0"/><stop offset=".55" stop-color="#dbb777"/><stop offset="1" stop-color="#926832"/></linearGradient>
 </defs>
-<!-- Recessed buckle: shoulders meet the three side rails at 111, 118, and 125. -->
-<path d="M168 110H432V118H420V125H408H192V118H180V111H168Z" fill="#121a28"/>
-<path d="M168 111H180V118H192V125H408V118H420V111H432" stroke="#78562d" stroke-width="3.1" stroke-linejoin="miter"/>
-<path d="M168 111H180V118H192V125H408V118H420V111H432" stroke="#d9b56a" stroke-width="1.7" stroke-linejoin="miter"/>
+<!-- The centered relief sits directly on the continuous middle rail. -->
 <g transform="translate(0 14)">
-<path d="M176 104C206 52 251 28 300 28C349 28 394 52 424 104Z" fill="url(#navy)" stroke="#72532c" stroke-width="3.8"/>
+<path d="M176 104C206 52 251 28 300 28C349 28 394 52 424 104Z" fill="url(#navy)"/>
+<path d="M176 104C206 52 251 28 300 28C349 28 394 52 424 104" stroke="#72532c" stroke-width="3.8"/>
 <path d="M176 104C206 52 251 28 300 28C349 28 394 52 424 104" stroke="url(#gold)" stroke-width="2.5"/>
 <path d="M179 103C209 53 253 30 300 30C347 30 391 53 421 103" stroke="#f2dba2" stroke-width=".65" opacity=".8"/>
 <g stroke="url(#gold)" stroke-width="1.2" opacity=".88">
@@ -34,6 +32,5 @@
 <path d="M272 98H328V100H272Z M269 100H331V102H269Z M266 102H334V104H266Z" fill="url(#stone)"/>
 <path d="M278 62H322M276 65H324M274 78H326M273 81H327M270 100H330M267 103H333" stroke="#f6dfa3" stroke-width=".65"/>
 </g>
-<path d="M176 105H424" stroke="#78562d" stroke-width="4"/><path d="M176 104H424" stroke="url(#gold)" stroke-width="2.8"/><path d="M176 103H424" stroke="#f4dca0" stroke-width=".65"/>
 </g>
 </svg>

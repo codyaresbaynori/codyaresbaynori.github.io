@@ -6,12 +6,12 @@
 </defs>
 <!-- Only the raised center is painted here; the continuous rails are drawn once in CSS. -->
 <path d="M113 94V54H198L260 9L322 54H407V94Z" fill="#172536"/>
-<path d="M113 74V54H198L260 9L322 54H407V74" stroke="#382b1a" stroke-width="4"/>
-<path d="M113 73V54H198L260 9L322 54H407V73" stroke="#d9b56a" stroke-width="2.8"/>
-<path d="M117 77V58H198M322 58H403V77" stroke="#f1d596" stroke-width="1.05"/>
+<path d="M111 73H113V54H198L260 9L322 54H407V73H409" stroke="#382b1a" stroke-width="4"/>
+<path d="M111 73H113V54H198L260 9L322 54H407V73H409" stroke="#d9b56a" stroke-width="2.8"/>
+<path d="M111 77H117V58H198M322 58H403V77H409" stroke="#f1d596" stroke-width="1.05"/>
 <g stroke="url(#brass)" stroke-width="1.85" stroke-linejoin="round">
- <path d="M5 76L260 94L115 56L260 94L146 56L260 94L177 56L260 94" />
- <path d="M515 76L260 94L405 56L260 94L374 56L260 94L343 56L260 94"/>
+ <path d="M28 77L260 94M117 58L260 94M146 58L260 94M177 58L260 94" />
+ <path d="M492 77L260 94M403 58L260 94M374 58L260 94M343 58L260 94"/>
 </g>
 <path d="M260 7L222 18L177 42L260 97L343 42L298 18Z" fill="#101924" stroke="#574021" stroke-width="4" stroke-linejoin="miter"/>
 <path d="M260 7L222 18L177 42L260 97L343 42L298 18Z" fill="url(#lacquer)" stroke="url(#brass)" stroke-width="2.8" stroke-linejoin="miter"/>
