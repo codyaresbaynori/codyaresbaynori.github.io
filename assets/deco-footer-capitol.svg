@@ -6,8 +6,6 @@
  <radialGradient id="dome" cx=".38" cy=".22" r=".82"><stop stop-color="#f6e1aa"/><stop offset=".55" stop-color="#d9b676"/><stop offset="1" stop-color="#9c7139"/></radialGradient>
  <linearGradient id="pillar"><stop stop-color="#98703a"/><stop offset=".3" stop-color="#eed7a0"/><stop offset=".55" stop-color="#dbb777"/><stop offset="1" stop-color="#926832"/></linearGradient>
 </defs>
-<path d="M0 65H600V134H0Z" fill="#121a28"/>
-<path d="M0 65H600M0 69H600" stroke="url(#gold)" stroke-width="1.8"/>
 <path d="M176 104C206 52 251 28 300 28C349 28 394 52 424 104Z" fill="url(#navy)" stroke="#72532c" stroke-width="3.8"/>
 <path d="M176 104C206 52 251 28 300 28C349 28 394 52 424 104" stroke="url(#gold)" stroke-width="2.5"/>
 <path d="M179 103C209 53 253 30 300 30C347 30 391 53 421 103" stroke="#f2dba2" stroke-width=".65" opacity=".8"/>
@@ -32,6 +30,4 @@
 <path d="M278 62H322M276 65H324M274 78H326M273 81H327M270 100H330M267 103H333" stroke="#f6dfa3" stroke-width=".65"/>
 </g>
 <path d="M159 105H441" stroke="#78562d" stroke-width="4"/><path d="M159 104H441" stroke="url(#gold)" stroke-width="2.8"/><path d="M159 103H441" stroke="#f4dca0" stroke-width=".65"/>
-<g stroke="#78562d" stroke-width="3.1"><path d="M0 112H168M0 119H180M0 126H192M600 112H432M600 119H420M600 126H408"/></g>
-<g stroke="url(#gold)" stroke-width="1.7"><path d="M0 111H168M0 118H180M0 125H192M600 111H432M600 118H420M600 125H408"/></g>
 </svg>
