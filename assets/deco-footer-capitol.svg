@@ -8,11 +8,6 @@
 </defs>
 <path d="M0 65H600V134H0Z" fill="#121a28"/>
 <path d="M0 65H600M0 69H600" stroke="url(#gold)" stroke-width="1.8"/>
-<!-- Continuous low cloud reliefs behind the broad central fan. -->
-<g stroke-linecap="round" stroke-linejoin="round">
- <path d="M36 105C48 86 68 85 82 100C88 87 102 82 119 86C131 68 151 65 169 82C179 70 194 73 207 86M564 105C552 86 532 85 518 100C512 87 498 82 481 86C469 68 449 65 431 82C421 70 406 73 393 86" stroke="#6e502a" stroke-width="3.8"/>
- <path d="M36 105C48 86 68 85 82 100C88 87 102 82 119 86C131 68 151 65 169 82C179 70 194 73 207 86M564 105C552 86 532 85 518 100C512 87 498 82 481 86C469 68 449 65 431 82C421 70 406 73 393 86" stroke="url(#gold)" stroke-width="2.1"/>
-</g>
 <path d="M176 104C206 52 251 28 300 28C349 28 394 52 424 104Z" fill="url(#navy)" stroke="#72532c" stroke-width="3.8"/>
 <path d="M176 104C206 52 251 28 300 28C349 28 394 52 424 104" stroke="url(#gold)" stroke-width="2.5"/>
 <path d="M179 103C209 53 253 30 300 30C347 30 391 53 421 103" stroke="#f2dba2" stroke-width=".65" opacity=".8"/>
