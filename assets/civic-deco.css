@@ -173,3 +173,16 @@ body.home .hero-ornament .ornament-star{width:18%;bottom:-13px}
 .civic-footer .footer-ornament{width:clamp(280px,38vw,500px);transform:translate(-50%,-48.5%)}
 footer.civic-footer{padding-top:clamp(44px,5vw,66px)}
 @media(max-width:620px){body.home .hero-ornament{width:min(235px,76vw);bottom:-2px}body.home .hero-ornament .ornament-star{bottom:-9px}.civic-footer .footer-ornament{width:min(285px,90vw)}footer.civic-footer{padding-top:42px}}
+
+/* Full-bleed Deco bands: extend the side rails, not the central artwork. */
+body.home .hero-ornament{--ornament-core:clamp(245px,26vw,350px);width:100%;height:calc(var(--ornament-core) * 98 / 520);aspect-ratio:auto}
+body.home .hero-ornament>img:first-child{position:absolute;left:50%;top:0;transform:translateX(-50%);width:var(--ornament-core);height:100%;object-fit:contain}
+body.home .hero-ornament .ornament-star{width:calc(var(--ornament-core) * .18);z-index:2}
+body.home .hero-ornament::before,body.home .hero-ornament::after,.civic-footer .footer-ornament::before,.civic-footer .footer-ornament::after{content:"";position:absolute;top:0;bottom:0;width:calc((100% - var(--ornament-core)) / 2 + 1px);pointer-events:none}
+body.home .hero-ornament::before,.civic-footer .footer-ornament::before{left:0}
+body.home .hero-ornament::after,.civic-footer .footer-ornament::after{right:0}
+body.home .hero-ornament::before,body.home .hero-ornament::after{background:linear-gradient(to bottom,transparent 0 72.5%,#382b1a 72.5% 73.1%,#d9b56a 73.1% 75.8%,#182536 75.8% 77.9%,#e5c98b 77.9% 78.9%,#172536 78.9% 91%,#f2d89a 91% 92.2%,#c9a466 92.2% 95.3%,#7c592c 95.3% 97%,transparent 97%)}
+.civic-footer .footer-ornament{--ornament-core:clamp(280px,38vw,500px);width:100%;height:calc(var(--ornament-core) * 134 / 600);aspect-ratio:auto}
+.civic-footer .footer-ornament img{position:absolute;left:50%;top:0;transform:translateX(-50%);width:var(--ornament-core);height:100%;object-fit:contain}
+.civic-footer .footer-ornament::before,.civic-footer .footer-ornament::after{background:linear-gradient(to bottom,transparent 0 47.8%,#d9b56a 47.8% 49.2%,#121a28 49.2% 50.8%,#d9b56a 50.8% 52.2%,#121a28 52.2% 82%,#d9b56a 82% 83.6%,#78562d 83.6% 84.6%,#121a28 84.6% 87.2%,#d9b56a 87.2% 88.8%,#78562d 88.8% 89.8%,#121a28 89.8% 92.5%,#d9b56a 92.5% 94.1%,#78562d 94.1% 95.1%,#121a28 95.1%)}
+@media(max-width:620px){body.home .hero-ornament{--ornament-core:min(235px,76vw)}.civic-footer .footer-ornament{--ornament-core:min(285px,90vw)}}
