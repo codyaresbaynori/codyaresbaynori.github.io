@@ -63,16 +63,13 @@ img{display:block;max-width:100%;height:auto}
   url("https://upload.wikimedia.org/wikipedia/commons/0/08/Dusk_at_U.S._Capitol%2C_Washington%2C_D.C..jpg") 23% 46%/cover no-repeat;
   opacity:.73
 }
+/* The original portrait and its silhouette have identical bounds.
+   Both use the same cover sizing and position against the solid navy header. */
 .hero-portrait{
-  position:absolute;top:64px;left:0;width:min(32%,540px);height:calc(100% - 64px);
-  object-fit:cover;object-position:center 4%;filter:brightness(.78) saturate(.8);z-index:-2;
-  -webkit-mask-image:linear-gradient(90deg,#000 63%,transparent);
-  mask-image:linear-gradient(90deg,#000 63%,transparent)
-}
-.home .hero:after{
-  position:absolute;inset:0;content:"";pointer-events:none;z-index:-1;
-  background:linear-gradient(0deg,#121a2859,transparent 28%),
-    linear-gradient(180deg,#121a28ad,transparent 20%),linear-gradient(90deg,transparent 16%,#121a285c 38%,#121a2826 75%,transparent)
+  position:absolute;inset:64px auto 0 0;width:min(35%,615px);height:calc(100% - 64px);
+  object-fit:cover;object-position:center 3%;z-index:-2;
+  -webkit-mask:url('/assets/headshot-mask.png') center 3% / cover no-repeat;
+  mask:url('/assets/headshot-mask.png') center 3% / cover no-repeat
 }
 .hero-content{
   margin:0 23% 0 29%;padding:35px 0 81px;flex:1;text-align:center;
@@ -104,21 +101,6 @@ img{display:block;max-width:100%;height:auto}
 .work-list article h3{font-size:clamp(25px,2.2vw,31px);color:var(--deco-oxblood);margin-bottom:10px}
 .work-list p{font-size:.96rem}
 
-/* A compact table of contents visually distinct from the nine issue buttons. */
-.home .writing-strip{padding-bottom:0;border-top:1px solid #d4c098}
-.writing-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 20px;margin-bottom:18px}
-.writing-head a{font-size:.94rem}
-.writing-strip .writing-head h2:after{display:none}
-.features{padding:0;margin:0;list-style:none;border-bottom:1px solid var(--line-gold)}
-.feature{
-  display:grid;grid-template-columns:24% 1fr auto;gap:clamp(20px,3vw,42px);align-items:center;
-  border-top:1px solid #ceb88d;padding:17px 0;text-decoration:none
-}
-.feature .byline{display:grid;gap:4px;font-size:.92rem;line-height:1.45;text-wrap:pretty}
-.feature .byline span+span{font:600 .74rem/1.4 Arial,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:#5b5447}
-.feature .feature-title{font:400 clamp(23px,2.02vw,29px)/1.2 var(--deco-display);color:var(--deep);text-wrap:balance}
-.feature .read-arrow{font:1.45rem/1 Georgia,serif;padding:0 6px}
-.feature:is(:hover,:focus-visible) .feature-title{color:var(--deco-oxblood);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em}
 #policy h2,.intro{text-align:center}
 #policy .intro{max-width:790px;margin:0 auto 22px;text-wrap:balance}
 
@@ -363,7 +345,6 @@ footer.civic-footer{border-top-color:transparent}
   .home .tagline{font-size:15px}
   .home .location{font-size:13px}
   .hero-portrait{width:38%}
-  .byline{overflow-wrap:anywhere}
 }
 @media(max-width:620px){
   .brand .approved-lockup{width:91px}
@@ -382,14 +363,10 @@ footer.civic-footer{border-top-color:transparent}
   .subpage .page-title p{font-size:.9375rem}
   .home .hero{min-height:0}
   .hero-portrait{
-    position:relative;inset:auto;align-self:center;width:min(100%,415px);height:clamp(257px,78vw,324px);
-    object-position:center 4%;
-    -webkit-mask-image:linear-gradient(#000 77%,transparent);
-    mask-image:linear-gradient(#000 77%,transparent)
+    position:relative;inset:auto;align-self:center;width:min(100%,390px);height:min(78vw,304px)
   }
-  .hero-scenery{inset:0;opacity:.27}
-  .home .hero:after{background:linear-gradient(0deg,#121a28 0%,#121a28ec 30%,transparent 51%)}
-  .hero-content{margin:-5px 0 0;padding:0 15px 64px}
+  .hero-scenery{inset:0 0 auto 0;height:56px;opacity:.25}
+  .hero-content{margin:0;padding:16px 15px 64px;background:var(--deep);border-top:1px solid var(--line-gold)}
   .home .hero h1{font-size:clamp(32px,8.6vw,45px)}
   .home .tagline{margin-top:8px;font-size:clamp(13px,3.75vw,16px)}
   .hero-rule{margin:12px auto}
@@ -405,14 +382,6 @@ footer.civic-footer{border-top-color:transparent}
   .about-copy h2{order:-2}
   .about-copy p:first-of-type{order:-1}
   .about-layout .print-frame{grid-area:auto;float:none;width:min(100%,330px);margin:20px auto 6px}
-  .home .writing-strip{padding-bottom:0}
-  .writing-head{align-items:flex-start;flex-direction:column;gap:5px}
-  .writing-head a{font-size:.89rem}
-  .feature{grid-template-columns:1fr auto;gap:8px 14px}
-  .feature .byline{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font-size:.85rem}
-  .feature .byline span+span{font-size:.7rem}
-  .feature .read-arrow{padding:0}
-  .feature .feature-title{font-size:23px}
   .work-links,.bio-links{gap:10px 18px;font-size:.875rem}
   .bio-links a+a{padding-left:17px}
   .issue-panel{min-height:119px;padding:32px 23px 25px}
@@ -431,15 +400,6 @@ footer.civic-footer{border-top-color:transparent}
   .footer-links span{width:100%}
   .confirmation-card{padding:26px 19px}
 }
-/* Blend the portrait into the navy margins on larger phones. */
-@media(min-width:416px) and (max-width:620px){
-  .hero-portrait{
-    -webkit-mask-image:linear-gradient(#000 77%,transparent),linear-gradient(90deg,transparent,#000 14% 86%,transparent);
-    -webkit-mask-composite:source-in;
-    mask-image:linear-gradient(#000 77%,transparent),linear-gradient(90deg,transparent,#000 14% 86%,transparent);
-    mask-composite:intersect
-  }
-}
 @media screen and (max-width:620px){
   .cv-page .bar{min-height:56px;padding:9px 16px}
   .cv-page .actions .btn{font-size:.65rem;padding:10px 12px}
@@ -449,4 +409,28 @@ footer.civic-footer{border-top-color:transparent}
 @media(max-width:379px){
   #connect .names{grid-template-columns:1fr}
   .archive-page .filters{display:grid;grid-template-columns:repeat(2,1fr)}
+}
+
+/* Subscription requests have their own explicit submission and feedback. */
+.home:has(#email-list) #connect,.interior:has(#email-list) .correspondence{padding-bottom:34px}
+#email-list{background:var(--cream);padding:0 0 clamp(80px,7vw,104px)}
+.interior #email-list{background:var(--paper)}
+.signup{
+  border-top:1px solid var(--line-gold);padding-top:28px;display:flex;align-items:center;
+  justify-content:center;gap:clamp(26px,5vw,70px)
+}
+.signup #list-title{font-size:clamp(28px,2.5vw,36px)}
+.signup #list-title:after{display:none}
+#signup-form{display:grid;grid-template-columns:minmax(0,1fr) auto;width:min(100%,460px)}
+#signup-form input[type=email],#signup-form button{padding:10px 16px;border:1px solid var(--line-gold);border-radius:0;min-height:46px}
+#signup-form input[type=email]{background:var(--paper);color:var(--deep);min-width:0;font-size:1rem;border-right:0}
+#signup-form button{background:var(--deco-oxblood);color:var(--paper);font-size:.9rem;letter-spacing:.025em;padding-inline:24px}
+#signup-form button:hover{background:var(--deep)}
+#signup-form button:disabled{cursor:wait;opacity:.8}
+.signup-status{grid-column:1/-1;font-size:.9rem;margin-top:10px;color:var(--deco-oxblood)}
+.signup-status:empty{display:none}
+@media(max-width:760px){
+  .signup{flex-direction:column;gap:16px;padding-top:22px}
+  #email-list{padding-bottom:62px}
+  #signup-form input[type=email],#signup-form button{padding-inline:12px}
 }
