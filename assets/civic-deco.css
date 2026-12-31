@@ -52,6 +52,7 @@ img{display:block;max-width:100%;height:auto}
 .subpage .page-title h1{font-size:clamp(37px,4vw,50px);margin:0}
 .subpage .hero-rule{margin:13px 0}
 .subpage .page-title p{color:var(--gold-light);font-size:1rem;line-height:1.65}
+.archive-header .page-title .hero-copy{max-width:875px;text-wrap:balance}
 .archive-header .eyebrow{margin-bottom:7px}
 
 /* Portrait, name and Capitol have separate areas in the opening image. */
@@ -115,11 +116,11 @@ img{display:block;max-width:100%;height:auto}
 }
 .feature .byline{display:grid;gap:4px;font-size:.92rem;line-height:1.45;text-wrap:pretty}
 .feature .byline span+span{font:600 .74rem/1.4 Arial,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:#5b5447}
-.feature .feature-title{font:400 clamp(23px,2.02vw,29px)/1.2 var(--deco-display);color:var(--deep);text-wrap:pretty}
+.feature .feature-title{font:400 clamp(23px,2.02vw,29px)/1.2 var(--deco-display);color:var(--deep);text-wrap:balance}
 .feature .read-arrow{font:1.45rem/1 Georgia,serif;padding:0 6px}
 .feature:is(:hover,:focus-visible) .feature-title{color:var(--deco-oxblood);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em}
 #policy h2,.intro{text-align:center}
-#policy .intro{max-width:680px;margin:0 auto 22px}
+#policy .intro{max-width:790px;margin:0 auto 22px;text-wrap:balance}
 
 /* A small geometric border gives each card the character of a printed label. */
 #policy{background:var(--deco-paper)}
@@ -246,7 +247,8 @@ body.archive-page{font-family:var(--deco-serif);font-size:16px}
 .archive-page .year{font:400 1.8rem/1.15 var(--deco-display);color:var(--deco-oxblood);letter-spacing:0;padding-top:22px}
 .archive-page .item{padding-block:23px}
 .archive-page .meta{color:#53596a;gap:4px 9px;margin-bottom:7px}
-.archive-page .title{font-size:clamp(25px,2.25vw,31px);text-wrap:pretty}
+.archive-page .title{font-size:clamp(25px,2.25vw,31px);text-wrap:balance}
+.archive-head p{ text-wrap:balance }
 .archive-page .title a{border:none}
 .archive-page .title a:hover,.archive-page .action a:hover{color:var(--deco-oxblood);text-decoration:underline;text-decoration-thickness:1px}
 .archive-page .desc{font-size:1rem;color:#404756}
@@ -428,6 +430,15 @@ footer.civic-footer{border-top-color:transparent}
   footer.civic-footer{padding-top:42px}
   .footer-links span{width:100%}
   .confirmation-card{padding:26px 19px}
+}
+/* Blend the portrait into the navy margins on larger phones. */
+@media(min-width:416px) and (max-width:620px){
+  .hero-portrait{
+    -webkit-mask-image:linear-gradient(#000 77%,transparent),linear-gradient(90deg,transparent,#000 14% 86%,transparent);
+    -webkit-mask-composite:source-in;
+    mask-image:linear-gradient(#000 77%,transparent),linear-gradient(90deg,transparent,#000 14% 86%,transparent);
+    mask-composite:intersect
+  }
 }
 @media screen and (max-width:620px){
   .cv-page .bar{min-height:56px;padding:9px 16px}
