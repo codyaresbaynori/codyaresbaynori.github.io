@@ -32,13 +32,16 @@ footer{background:var(--navy-dark);color:rgba(223,202,145,.7);padding:28px 40px;
 [hidden]{display:none!important}
 @media(max-width:760px){.masthead{padding:0 20px}.brand{font-size:1rem}.nav{gap:14px}.nav li:nth-child(1),.nav li:nth-child(2),.nav li:nth-child(5){display:none}.hero{padding:56px 22px 52px}.archive{padding:38px 22px 70px}.archive-head{grid-template-columns:1fr}.filters{justify-content:flex-start}.year-block{grid-template-columns:1fr}.year{padding:28px 0 10px}.entries{border-left:0}.item{padding:22px 0}.footer-inner{flex-direction:column}}
 .brand{display:inline-flex;align-items:center;gap:8px;text-decoration:none;flex-shrink:0}.brand .masthead-logo{width:34px;height:34px;mask-image:none;-webkit-mask-image:none;opacity:1}.brand-initials{font-family:"Libre Caslon Text",Georgia,serif;font-size:23px;letter-spacing:.045em;color:#faf6ef}@media(max-width:600px){.brand .masthead-logo{width:26px;height:26px}.brand-initials{font-size:18px}}</style>
-<link rel="stylesheet" href="/assets/civic-deco.css?v=10"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap"></head>
+<link rel="stylesheet" href="/assets/civic-deco.css?v=12"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
+<script src="/assets/navigation.js?v=1" defer></script>
+</head>
 <body class="archive-page">
-<header class="subpage archive-header"><div class="masthead"><a class="brand" href="/" aria-label="Cody Ares Baynori home"><img class="approved-lockup" src="/assets/cab-approved.png" alt="C·A·B" width="2048" height="653"></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav id="site-nav" aria-label="Main navigation"><ul><li><a href="/about/">About</a></li><li><a href="/writing/" aria-current="page">Writing</a></li><li><a href="/work/">My Work</a></li><li><a href="/connect/">Connect</a></li></ul></nav></div><div class="wrap page-title">
+<header class="subpage archive-header"><div class="masthead"><a class="brand" href="/" aria-label="Cody Ares Baynori home"><img class="approved-lockup" src="/assets/cab-approved.png" alt="C·A·B" width="2048" height="653"></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav id="site-nav" aria-label="Main navigation"><ul><li><a href="/about/">About</a></li><li><a href="/writing/" aria-current="page">Writing</a></li><li><a href="/connect/">Connect</a></li></ul></nav></div><div class="wrap page-title">
     <div class="eyebrow">Writing &amp; Research</div>
     <h1>Writing</h1><div class="hero-rule"></div>
     <p class="hero-copy">Published commentary, research, and other selected work. Bylined pieces and substantive contributions are labeled clearly, and any work hosted here before publication will be marked <strong>Unpublished</strong>.</p>
-  </div><div class="hero-ornament" aria-hidden="true"><img src="/assets/deco-hero-divider.svg?v=9" alt=""><img class="ornament-star" src="/assets/star-approved.png" alt=""></div></header>
+  </div>
+<div class="hero-ornament" aria-hidden="true"><img src="/assets/deco-hero-divider.svg?v=9" alt=""><img class="ornament-star" src="/assets/star-approved.png" alt=""></div></header>
 
 <main class="archive">
 <div class="wrap">
@@ -47,11 +50,11 @@ footer{background:var(--navy-dark);color:rgba(223,202,145,.7);padding:28px 40px;
       <h2>Archive</h2>
       <p>Published work, research contributions, and selected writing in one growing catalogue.</p>
     </div>
-    <div class="filters" aria-label="Filter writing">
-      <button class="filter active" data-filter="all">All</button>
-      <button class="filter" data-filter="research">Research</button>
-      <button class="filter" data-filter="opinion">Opinion</button>
-      <button class="filter" data-filter="other">Other</button>
+    <div class="filters" role="group" aria-label="Filter writing">
+      <button class="filter active" aria-pressed="true" data-filter="all">All</button>
+      <button class="filter" aria-pressed="false" data-filter="research">Research</button>
+      <button class="filter" aria-pressed="false" data-filter="opinion">Opinion</button>
+      <button class="filter" aria-pressed="false" data-filter="other">Other</button>
     </div>
   </div>
 
@@ -66,9 +69,9 @@ footer{background:var(--navy-dark);color:rgba(223,202,145,.7);padding:28px 40px;
       </article>
       <article class="item" data-type="opinion">
         <div class="meta"><span class="role">Author</span><span class="dot">•</span><span>The Hoya</span><span class="dot">•</span><span>Viewpoint</span></div>
-        <h3 class="title"><a href="https://thehoya.com/opinion/opinion-top/viewpoint-create-questbridge-partnership-at-gu/" target="_blank" rel="noopener">Create QuestBridge Partnership at GU</a></h3>
+        <h3 class="title"><a href="https://thehoya.com/opinion/viewpoint-create-questbridge-partnership-at-gu/" target="_blank" rel="noopener">Create QuestBridge Partnership at GU</a></h3>
         <p class="desc">An argument for Georgetown to build a formal QuestBridge partnership and expand access for high-achieving students from low-income backgrounds.</p>
-        <div class="action"><a href="https://thehoya.com/opinion/opinion-top/viewpoint-create-questbridge-partnership-at-gu/" target="_blank" rel="noopener">Read at The Hoya ↗</a></div>
+        <div class="action"><a href="https://thehoya.com/opinion/viewpoint-create-questbridge-partnership-at-gu/" target="_blank" rel="noopener">Read at The Hoya ↗</a></div>
       </article>
       <article class="item" data-type="opinion">
         <div class="meta"><span class="role">Author</span><span class="dot">•</span><span>LinkNKY</span><span class="dot">•</span><span>Opinion</span></div>
@@ -145,18 +148,19 @@ footer{background:var(--navy-dark);color:rgba(223,202,145,.7);padding:28px 40px;
     </div>
   </section>
 </div>
+
 </main>
 
 <footer class="civic-footer"><div class="footer-ornament" aria-hidden="true"><img src="/assets/deco-footer-capitol.svg?v=9" alt=""></div><div class="footer-center"><a class="footer-brand" href="/" aria-label="Cody Ares Baynori home"><img class="approved-lockup" src="/assets/cab-approved.png" alt="C·A·B" width="2048" height="653"></a><div class="footer-links"><span>© 2026 Cody Ares Baynori</span><a href="/connect/">Connect</a><a href="/cv/">CV</a></div></div></footer>
 <script>
-const mast=document.querySelector('.archive-header .masthead'),menu=mast.querySelector('.nav-toggle');
-function closeMenu(){mast.classList.remove('open');menu.setAttribute('aria-expanded','false')}
-menu.addEventListener('click',()=>{const open=mast.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});mast.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
 const buttons=[...document.querySelectorAll('.filter')];
 const items=[...document.querySelectorAll('.item')];
 const blocks=[...document.querySelectorAll('[data-year-block]')];
 buttons.forEach(button=>button.addEventListener('click',()=>{
-  buttons.forEach(b=>b.classList.remove('active'));button.classList.add('active');
+  buttons.forEach(b=>{
+    b.classList.toggle('active', b===button);
+    b.setAttribute('aria-pressed', String(b===button));
+  });
   const f=button.dataset.filter;
   items.forEach(item=>{const types=item.dataset.type.split(' ');item.hidden=!(f==='all'||types.includes(f));});
   blocks.forEach(block=>{block.hidden=!block.querySelector('.item:not([hidden])');});
