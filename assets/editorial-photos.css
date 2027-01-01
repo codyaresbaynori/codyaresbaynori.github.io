@@ -1,16 +1,14 @@
 /* Shared photographic treatments for the three interior pages. */
 .profile,.public-life { background:var(--cream); }
 .profile { padding:clamp(46px,5vw,74px) 22px clamp(76px,8vw,112px); }
-.profile article { max-width:1000px; margin:auto; font-size:clamp(17px,1.5vw,19px); line-height:1.72; }
+.profile article { max-width:1000px; margin:auto; font-size:clamp(16px,1.35vw,18px); line-height:1.72; }
 .profile-opening { display:grid; grid-template-columns:minmax(0,1fr) 28%; column-gap:clamp(36px,5vw,72px); row-gap:1em; align-content:start; }
-.profile-opening>p { font-size:clamp(21px,1.9vw,25px); line-height:1.57; }
+.profile-opening>p { font-size:clamp(19px,1.75vw,23px); line-height:1.57; }
 .profile-copy { max-width:730px; margin:auto; }
 .profile figure,.public-life figure { margin:0; }
 .profile figure img,.public-life img { width:100%; height:auto; }
-.profile figcaption { font-size:15px; line-height:1.55; font-style:italic; text-align:center; margin:12px auto 0; max-width:54ch; }
 .profile .archive-print { grid-column:2; grid-row:1/3; align-self:start; padding:10px 10px 16px; background:var(--paper); border:1px solid var(--line-gold); }
-.archive-print img,.oath-print img,.public-photos img { outline:1px solid var(--line-gold); outline-offset:-1px; }
-.archive-print span { display:block; color:var(--deco-oxblood); font:normal 600 12px/1.6 Georgia,serif; text-transform:uppercase; letter-spacing:.09em; margin-bottom:6px; }
+.profile figure img,.public-photos img { outline:1px solid var(--line-gold); outline-offset:-1px; }
 .profile :is(.campus-print,.oath-print) { margin:clamp(30px,4vw,52px) auto; }
 .campus-print { max-width:510px; }
 .oath-print { max-width:810px; }
@@ -18,24 +16,64 @@
 .consulting { margin-top:clamp(44px,5vw,72px); }
 .interior :is(.consulting,.public-life) h2 { text-align:center; }
 .interior :is(.consulting,.public-life) h2::after { margin:14px auto 28px; width:96px; }
-.profile-actions { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; max-width:730px; margin:32px auto 0; }
-.interior .profile .profile-actions a { display:grid; place-items:center; text-align:center; background:var(--deco-oxblood); color:var(--paper); border:1px solid var(--gold); min-height:54px; padding:10px 12px; font-size:16px; text-decoration:none; }
-.interior .profile .profile-actions a:is(:hover,:focus-visible) { background:#562020; color:var(--paper); text-decoration:underline; }
+/* A common caption and source line for every plate. */
+:is(.profile,.public-life) figcaption {
+  margin:12px auto 0; max-width:54ch; text-align:center; text-wrap:balance;
+  font:italic 15px/1.48 var(--deco-serif); color:var(--ink);
+}
+:is(.profile,.public-life) figcaption small {
+  display:block; margin-top:5px; color:var(--deco-oxblood);
+  font:normal 12px/1.5 var(--deco-serif); letter-spacing:.055em; text-transform:uppercase;
+}
+.profile :is(.campus-print,.oath-print) picture,.profile .campus-print img { display:block; }
+.profile :is(.campus-print,.oath-print) { padding:8px 8px 14px; background:var(--paper); border:1px solid var(--line-gold); }
+.profile-actions { display:flex; justify-content:center; gap:16px; flex-wrap:wrap; margin:32px auto 0; }
+.interior .profile .profile-actions a {
+  display:grid; place-items:center; text-align:center; text-decoration:none; line-height:1.7;
+  justify-self:center;min-height:44px;min-width:min(100%,185px);padding:10px 20px;font-size:13px;
+  letter-spacing:.065em;text-transform:uppercase;background:var(--deco-oxblood);color:#fff1d2;
+  border:1px solid var(--gold);box-shadow:inset 0 0 0 3px var(--deco-oxblood),inset 0 0 0 4px var(--gold)
+}
+.interior .profile .profile-actions a:is(:hover,:focus-visible) { background:#843535; color:var(--paper); }
+
+/* Give the central pair more space and align the smaller prints to their midpoints. */
 .interior main>.public-life { padding:18px 22px 56px; }
-.public-photos { max-width:910px; margin:auto; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:36px 30px; }
-.public-photos figcaption { margin-top:12px; line-height:1.45; text-align:center; }
-.public-photos small { display:block; color:#683b32; font-size:14px; margin-top:5px; }
-.lecture-art { position:absolute; inset:65px 0 0 auto; width:min(48%,640px); overflow:hidden; z-index:-1; pointer-events:none; mask-image:linear-gradient(to right,transparent,#000 24%,#000 80%,transparent); }
-.lecture-art img { width:100%; height:100%; object-fit:cover; object-position:50% 36%; opacity:.62; mask-image:linear-gradient(transparent,#000 17%,#000 78%,transparent); }
+.public-photos {
+  max-width:1170px; margin:auto; display:grid; gap:clamp(12px,1.5vw,22px);
+  grid-template-columns:1fr 1.44fr 1.44fr 1fr; grid-template-areas:"bragg carper hassan vilsack";
+  padding:26px 0; border-block:1px solid var(--line-gold);
+}
+.public-photos .carper {grid-area:carper}
+.public-photos .hassan {grid-area:hassan}
+.public-photos .bragg {grid-area:bragg}
+.public-photos .vilsack {grid-area:vilsack}
+.public-photos figure { min-width:0; }
+.public-photos img { padding:5px; background:var(--paper); outline-offset:-1px; }
+.public-photos .flank { padding-top:18%; }
+.public-photos .flank img { opacity:.8; filter:saturate(.74); }
+
+/* Keep the original title and ornament, with room for the presenter. */
+.archive-header .page-title { min-height:clamp(208px,17vw,260px); align-content:center; }
+.lecture-art { position:absolute; inset:65px 0 0 auto; width:min(48%,620px); overflow:hidden; z-index:-1; pointer-events:none; mask-image:linear-gradient(to right,transparent,#000 22%,#000 83%,transparent); }
+.lecture-art img { width:100%; height:100%; object-fit:cover; object-position:50% 36%; opacity:.76; mask-image:linear-gradient(transparent,#000 12%,#000 82%,transparent); }
+@media(max-width:960px) {
+ .public-photos {max-width:740px;grid-template-columns:1fr 1fr;grid-template-areas:"carper hassan" "bragg vilsack";row-gap:26px}
+ .public-photos .flank {padding-top:0;width:85%;justify-self:center}
+}
 @media(max-width:850px) {
- .lecture-art { display:none; }
+ .archive-header .page-title {display:grid;min-height:180px}
+ .lecture-art {top:57px;width:54%}
  .profile-opening { display:flex; flex-direction:column; gap:24px; }
  .profile .archive-print { width:min(100%,278px); margin:auto; }
  .profile-actions { gap:10px; }
 }
 @media(max-width:680px) {
- .profile-actions,.public-photos { grid-template-columns:1fr; }
- .profile-actions { max-width:365px; }
- .public-photos { max-width:440px; gap:30px; }
- .profile figcaption { font-size:14px; }
+ .profile-actions {flex-direction:column;max-width:310px}
+ .archive-header .page-title {min-height:155px}
+ .lecture-art {width:57%}
+ .lecture-art img {object-position:32% 36%}
+}
+@media(max-width:520px) {
+ .public-photos {max-width:380px;grid-template-columns:1fr;grid-template-areas:"carper" "hassan" "bragg" "vilsack"}
+ .public-photos .flank {width:81%}
 }
