@@ -13,7 +13,7 @@
     const timeout = setTimeout(() => controller.abort(), 30000);
     button.disabled = true;
     form.elements.email.readOnly = true;
-    status.textContent = 'Sending your request…';
+    status.textContent = 'Submitting your request…';
     try {
       const response = await fetch(form.action, {
         method: 'POST', body, headers: {Accept: 'application/json'}, signal: controller.signal
@@ -23,9 +23,9 @@
         throw new Error('Request not confirmed');
       }
       form.reset();
-      status.textContent = 'Thank you. Your request to join the email list has been received.';
+      status.textContent = 'Thanks. Your request to join the email list has been received.';
     } catch {
-      status.textContent = 'We couldn’t confirm your request. Please try again or use the contact email above.';
+      status.textContent = 'We couldn’t confirm your signup. Please try again or email contact@codyaresbaynori.com.';
     } finally {
       clearTimeout(timeout);
       form.elements.email.readOnly = false;

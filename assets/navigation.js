@@ -5,6 +5,7 @@
   const mobile = window.matchMedia('(max-width: 620px)');
   function setOpen(open) {
     mast.classList.toggle('open', open);
+    toggle.textContent = open ? 'Close menu' : 'Open menu';
     toggle.setAttribute('aria-expanded', String(open));
   }
   toggle.addEventListener('click', () => setOpen(!mast.classList.contains('open')));
