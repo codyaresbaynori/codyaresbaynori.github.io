@@ -39,14 +39,14 @@ img{display:block;max-width:100%;height:auto}
   background:none;border-bottom:1px solid var(--line-gold);z-index:5
 }
 .brand,.footer-brand{display:inline-flex;align-items:center;flex-shrink:0;line-height:0}
-.brand .approved-lockup{width:112px;height:auto}
+.brand .approved-lockup{width:124px;height:auto}
 .masthead nav ul{display:flex;gap:clamp(24px,3vw,42px);list-style:none;margin:0;padding:0}
-.masthead nav a{display:block;font:15px/1.4 var(--deco-serif);text-decoration:none;padding:7px 0;color:var(--paper)}
+.masthead nav a{display:block;font:16.5px/1.4 var(--deco-serif);text-decoration:none;padding:7px 0;color:var(--paper)}
 .masthead nav a:is(:hover,:focus-visible){color:var(--gold-light);text-decoration:underline}
 .masthead nav a[aria-current=page]{box-shadow:inset 0 -2px #d6a39a}
 .nav-toggle{display:none;color:var(--paper);border:1px solid var(--line-gold);background:transparent;padding:5px 15px}
 .hero-rule{
-  width:min(280px,60%);height:1px;margin:15px auto;
+  width:min(322px,65%);height:1px;margin:15px auto;
   background:linear-gradient(90deg,#c9a84c 0 44%,#a55c51 44% 56%,#c9a84c 56%)
 }
 .subpage .page-title{padding:26px 0 45px;display:grid;grid-template-columns:1fr auto;align-items:center}
@@ -70,9 +70,9 @@ img{display:block;max-width:100%;height:auto}
   display:flex;flex-direction:column;align-items:center;justify-content:center;
   text-shadow:0 1px 9px #0b1222
 }
-.home .hero h1{font-size:clamp(36px,4.25vw,70px);line-height:1.08;text-wrap:balance}
-.home .tagline{font-size:clamp(16px,1.55vw,23px);margin-top:11px}
-.home .location{font-size:clamp(14px,1.2vw,19px);color:var(--gold-light)}
+.home .hero h1{font-size:clamp(37px,5.1vw,84px);line-height:1.08;text-wrap:balance}
+.home .tagline{font-size:clamp(16px,1.72vw,26px);margin-top:11px}
+.home .location{font-size:clamp(14px,1.3vw,21px);color:var(--gold-light)}
 
 /* The two documentary photographs retain their full original frames. */
 #about,#work{background:var(--cream)}
@@ -115,7 +115,7 @@ img{display:block;max-width:100%;height:auto}
   display: flex; flex-direction: column; align-items: center; justify-content: center;
   gap: 12px; width: 100%; height: 100%; min-height: 84px; padding: 15px 13px;
   background: none; color: inherit; border: none; text-align: center; text-wrap: balance;
-  font: 400 clamp(14px,1.25vw,17px)/1.35 var(--deco-serif);
+  font: 400 clamp(14px,1.3vw,18px)/1.35 var(--deco-serif);
 }
 .issue button::after { content: ""; width: min(76px, 42%); height: 1px; background: var(--deco-gold); }
 .issue.is-open { color: var(--deco-paper); --card-fill: #1a2338; --card-edge: var(--deco-oxblood); }
@@ -422,4 +422,16 @@ footer.civic-footer{border-top-color:transparent}
   .signup-intro{text-align:center}
   #signup-form input[type=email]{padding-inline:12px}
   #signup-form button{padding-inline:15px}
+}
+
+/* Increase the homepage reading area only where there is room. */
+@media(min-width:1200px){
+  .home main .wrap{width:min(1240px,calc(100% - 128px))}
+  .home #connect>.wrap{max-width:1240px}
+  .home .about-copy p{font-size:clamp(16px,1.22vw,18px)}
+  .home .bio-links{margin-top:24px;font-size:1rem}
+  .home #about{padding-block:clamp(48px,4vw,64px)}
+}
+@media(min-width:851px){
+  .home .hero-portrait{mask-image:linear-gradient(#000 91%,rgba(0,0,0,.92))}
 }
