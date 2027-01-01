@@ -55,22 +55,20 @@ img{display:block;max-width:100%;height:auto}
 .archive-header .page-title .hero-copy{max-width:875px;text-wrap:balance}
 .archive-header .eyebrow{margin-bottom:7px}
 
-/* Portrait, name and Capitol have separate areas in the opening image. */
-.home .hero{min-height:clamp(390px,33vw,550px);display:flex;flex-direction:column}
-/* Ease the skyline into navy across the title. */
+/* A single dusk panorama keeps the clouds and city lights continuous. */
+.home .hero{min-height:clamp(355px,31vw,680px);display:flex;flex-direction:column}
 .hero-scenery{
-  position:absolute;inset:0 0 0 48%;z-index:-3;
-  background:linear-gradient(180deg,rgba(18,26,40,.48),rgba(18,26,40,.06) 55%,rgba(18,26,40,.26)),
-    url("https://upload.wikimedia.org/wikipedia/commons/0/08/Dusk_at_U.S._Capitol%2C_Washington%2C_D.C..jpg") left calc(26% + 5px)/max(116%, 545px) auto no-repeat;
-  --sky:linear-gradient(90deg,transparent,rgba(0,0,0,.025) 9%,rgba(0,0,0,.11) 18%,rgba(0,0,0,.26) 27%,rgba(0,0,0,.47) 36%,rgba(0,0,0,.66) 45%,rgba(0,0,0,.79) 55%,rgba(0,0,0,.85) 69%,rgba(0,0,0,.84));
-  -webkit-mask-image:var(--sky);mask-image:var(--sky)
+  position:absolute;inset:0;z-index:-3;
+  background:linear-gradient(180deg,#07152666,transparent 34%),
+    radial-gradient(ellipse 29% 56% at 49% 51%,#07132388,transparent),
+    url('/assets/dusk-panorama.webp') 71% 15% / cover no-repeat
 }
 .hero-portrait{
-  position:absolute;inset:auto auto 0 0;width:min(35%,615px);height:calc(100% - 64px);
+  position:absolute;inset:auto auto 0 0;width:35%;height:calc(100% - 55px);
   object-fit:contain;object-position:center bottom;z-index:-2
 }
 .hero-content{
-  margin:0 23% 0 29%;padding:35px 0 81px;flex:1;text-align:center;
+  margin:0 29% 0 29%;padding:35px 0 81px;flex:1;text-align:center;
   display:flex;flex-direction:column;align-items:center;justify-content:center;
   text-shadow:0 1px 9px #0b1222
 }
@@ -309,9 +307,9 @@ footer.civic-footer{border-top-color:transparent}
 
 :is(body.interior,body.archive-page) .hero-ornament{--ornament-core:clamp(190px,21vw,280px)}
 @media(max-width:950px){
-  .hero-content{margin-inline:33% 14%}
+  .hero-content{margin-inline:31% 24%}
   .hero-portrait{width:36%}
-  .hero-scenery{left:51%;opacity:.65;background-position:center,20% 26%}
+  .hero-scenery{background-position:center,center,63% 15%}
   .archive-page .archive-head{grid-template-columns:1fr;gap:16px}
   .archive-page .filters{justify-content:flex-start}
   .about-layout{grid-template-columns:1fr 33%}
@@ -361,9 +359,9 @@ footer.civic-footer{border-top-color:transparent}
   .subpage .page-title p{font-size:.9375rem}
   .home .hero{min-height:0}
   .hero-portrait{
-    position:relative;inset:auto;align-self:center;width:min(94%,365px);height:auto
+    position:relative;inset:auto;align-self:flex-start;width:62%;height:auto
   }
-  .hero-scenery{display:none}
+  .hero-scenery{height:calc(56px + 56.26vw);background-position:center,center,76% top;background-size:auto,auto,auto max(100%,305px)}
   .hero-content{margin:0;padding:16px 15px 64px;background:var(--deep);border-top:1px solid var(--line-gold)}
   .home .hero h1{font-size:clamp(32px,8.6vw,45px)}
   .home .tagline{margin-top:8px;font-size:clamp(13px,3.75vw,16px)}
