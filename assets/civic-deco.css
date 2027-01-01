@@ -197,13 +197,13 @@ img{display:block;max-width:100%;height:auto}
 }
 #connect textarea{resize:vertical;min-height:84px}
 #connect textarea::placeholder{color:#665b4a;opacity:1}
-#connect .submit{
+#connect .submit,#signup-form button{
   justify-self:center;min-height:44px;min-width:min(100%,185px);padding:10px 20px;font-size:13px;
   letter-spacing:.065em;text-transform:uppercase;background:var(--deco-oxblood);color:#fff1d2;
   border:1px solid var(--gold);box-shadow:inset 0 0 0 3px var(--deco-oxblood),inset 0 0 0 4px var(--gold)
 }
-#connect .submit:hover:not(:disabled){background:#843535;color:var(--paper)}
-#connect .submit:disabled{opacity:.65;cursor:wait}
+#connect .submit:hover:not(:disabled),#signup-form button:hover:not(:disabled){background:#843535;color:var(--paper)}
+#connect .submit:disabled,#signup-form button:disabled{opacity:.65;cursor:wait}
 #connect .form-status{color:var(--gold-light);font-size:14px;text-align:center}
 #connect .form-status:empty{display:none}
 /* One list, with the title as the single link to each publication. */
@@ -409,15 +409,17 @@ footer.civic-footer{border-top-color:transparent}
 .signup #list-title{font-size:clamp(28px,2.5vw,36px)}
 .signup #list-title:after{display:none}
 #signup-form{display:grid;grid-template-columns:minmax(0,1fr) auto;width:min(100%,460px)}
-#signup-form input[type=email],#signup-form button{padding:10px 16px;border:1px solid var(--line-gold);border-radius:0;min-height:46px}
-#signup-form input[type=email]{background:var(--paper);color:var(--deep);min-width:0;font-size:1rem;border-right:0}
-#signup-form button{background:var(--deco-oxblood);color:var(--paper);font-size:.9rem;letter-spacing:.025em;padding-inline:24px}
-#signup-form button:hover{background:var(--deep)}
-#signup-form button:disabled{cursor:wait;opacity:.8}
+.signup-intro{max-width:390px}
+.signup-intro #list-description{margin-top:6px;font-size:.9375rem;line-height:1.55;text-wrap:balance}
+#signup-form input[type=email]{padding:10px 16px;border:1px solid var(--line-gold);border-right:0;
+  background:var(--paper);color:var(--deep);min-width:0;font-size:1rem;border-radius:0}
+#signup-form button{justify-self:stretch;min-width:0;padding-inline:24px;border-radius:0}
 .signup-status{grid-column:1/-1;font-size:.9rem;margin-top:10px;color:var(--deco-oxblood)}
 .signup-status:empty{display:none}
 @media(max-width:760px){
   .signup{flex-direction:column;gap:16px;padding-top:22px}
   #email-list{padding-bottom:62px}
-  #signup-form input[type=email],#signup-form button{padding-inline:12px}
+  .signup-intro{text-align:center}
+  #signup-form input[type=email]{padding-inline:12px}
+  #signup-form button{padding-inline:15px}
 }

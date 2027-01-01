@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Connect — Cody Ares Baynori</title><link rel="icon" type="image/png" href="/assets/star-approved.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
-<link rel="stylesheet" href="/assets/civic-deco.css?v=17"><script src="/assets/contact-form.js?v=5" defer></script>
+<link rel="stylesheet" href="/assets/civic-deco.css?v=18"><script src="/assets/contact-form.js?v=5" defer></script>
 <script src="/assets/navigation.js?v=1" defer></script>
 <script src="/assets/signup.js?v=1" defer></script>
 </head><body class="interior"><header class="subpage"><div class="masthead"><a class="brand" href="/" aria-label="Cody Ares Baynori home"><img class="approved-lockup" src="/assets/cab-approved.png" alt="C·A·B" width="2048" height="653"></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav id="site-nav" aria-label="Main navigation"><ul><li><a href="/about/">About</a></li><li><a href="/writing/">Writing</a></li><li><a href="/connect/" aria-current="page">Connect</a></li></ul></nav></div><div class="wrap page-title"><h1>Connect</h1><div class="hero-rule"></div></div>
@@ -10,8 +10,11 @@
 </section>
 <section id="email-list" aria-labelledby="list-title">
   <div class="wrap signup">
-    <h2 id="list-title">Join the email list</h2>
-    <form id="signup-form" method="post" action="https://formspree.io/f/xgayygen" aria-labelledby="list-title">
+    <div class="signup-intro">
+      <h2 id="list-title">Join the email list</h2>
+      <p id="list-description">I’ll send occasional notes about my work, my writing, and what else I’m up to.</p>
+    </div>
+    <form id="signup-form" method="post" action="https://formspree.io/f/xgayygen" aria-labelledby="list-title" aria-describedby="list-description">
       <input type="hidden" name="subject" value="Email list signup request">
       <input type="hidden" name="message" value="Please add me to Cody Ares Baynori’s email list.">
       <input type="email" name="email" aria-label="Email address" placeholder="Email address" autocomplete="email" required maxlength="254">
