@@ -9,153 +9,93 @@
 <link rel="icon" type="image/png" href="/assets/star-approved.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--navy:#172238;--navy-dark:#142036;--navy-mid:#1b2942;--gold:#c5a35a;--gold-light:#dfca91;--gold-pale:#f1e4bf;--cream:#f2ead8;--cream-light:#faf6ef;--ink:#1c2130;--muted:#626775;--line:#d9d0bd}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream-light);color:var(--ink);font-family:"Libre Caslon Text",Georgia,serif;font-size:17px;line-height:1.65}
-a{color:inherit}.masthead{position:sticky;top:0;z-index:20;height:57px;padding:0 40px;background:var(--navy-dark);border-bottom:1px solid rgba(197,163,90,.25);display:flex;align-items:center;justify-content:space-between}
-.brand{display:flex;align-items:center;text-decoration:none}
-.masthead-logo{height:36px;width:auto;display:block;opacity:.92;transition:opacity .2s;mask-image:radial-gradient(ellipse 80% 70% at 50% 40%,black 30%,rgba(0,0,0,.8) 52%,rgba(0,0,0,.3) 72%,transparent 90%);-webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 40%,black 30%,rgba(0,0,0,.8) 52%,rgba(0,0,0,.3) 72%,transparent 90%)}
-.masthead-logo:hover{opacity:1}.nav{display:flex;gap:30px;list-style:none;margin:0;padding:0;font-family:'Source Sans 3',Arial,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
-.nav a{color:var(--gold-light);text-decoration:none}.nav a:hover,.nav a[aria-current="page"]{color:#fff}
-.hero{background:var(--navy-dark);color:white;padding:78px 40px 72px;border-bottom:1px solid rgba(197,163,90,.28)}
-.wrap{max-width:1080px;margin:0 auto}.eyebrow{font-family:'Source Sans 3',Arial,sans-serif;color:var(--gold-light);font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;margin-bottom:18px}
-h1{font-size:clamp(3.25rem,8vw,6.7rem);line-height:.9;letter-spacing:-.045em;margin:0 0 28px;font-weight:500}.hero-copy{max-width:760px;font-size:1.18rem;color:#f5f0e4;margin:0;line-height:1.65}.hero-copy strong{color:var(--gold-pale);font-weight:500}
-.archive{padding:54px 40px 90px}.archive-head{display:grid;grid-template-columns:1fr auto;gap:26px;align-items:end;padding-bottom:24px;border-bottom:1px solid var(--line)}
-.archive-head h2{font-size:2rem;font-weight:500;margin:0 0 8px}.archive-head p{margin:0;color:var(--muted);max-width:650px}
-.filters{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.filter{font-family:'Source Sans 3',Arial,sans-serif;font-size:10px;letter-spacing:.13em;text-transform:uppercase;font-weight:650;padding:9px 12px;border:1px solid #bfb5a3;background:transparent;color:#4d5260;cursor:pointer}.filter:hover,.filter.active{background:var(--navy);border-color:var(--navy);color:var(--gold-pale)}
-.year-block{display:grid;grid-template-columns:120px 1fr;border-bottom:1px solid var(--line)}.year{padding:33px 18px 30px 0;font-family:'Source Sans 3',Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:.15em;color:#676b75}.entries{border-left:1px solid var(--line)}
-.item{padding:30px 0 30px 34px;border-bottom:1px solid var(--line)}.item:last-child{border-bottom:0}.meta{display:flex;gap:9px;align-items:center;flex-wrap:wrap;font-family:'Source Sans 3',Arial,sans-serif;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#676b75;margin-bottom:10px}.role{color:#806a34;font-weight:700}.dot{opacity:.45}
-.title{font-size:1.48rem;line-height:1.25;font-weight:550;margin:0 0 8px;max-width:850px}.title a{text-decoration:none;border-bottom:1px solid rgba(23,34,56,.2)}.title a:hover{color:#745d28;border-bottom-color:#745d28}.desc{margin:0;max-width:790px;color:#515765;font-size:.98rem}.action{margin-top:12px;font-family:'Source Sans 3',Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.action a{text-decoration:none;color:#745d28}.action a:hover{text-decoration:underline}
-
-footer{background:var(--navy-dark);color:rgba(223,202,145,.7);padding:28px 40px;font-family:'Source Sans 3',Arial,sans-serif;font-size:10px;letter-spacing:.14em;text-transform:uppercase}.footer-inner{max-width:1080px;margin:0 auto;display:flex;justify-content:space-between;gap:20px}.footer-inner a{text-decoration:none;color:var(--gold-light)}
-[hidden]{display:none!important}
-@media(max-width:760px){.masthead{padding:0 20px}.brand{font-size:1rem}.nav{gap:14px}.nav li:nth-child(1),.nav li:nth-child(2),.nav li:nth-child(5){display:none}.hero{padding:56px 22px 52px}.archive{padding:38px 22px 70px}.archive-head{grid-template-columns:1fr}.filters{justify-content:flex-start}.year-block{grid-template-columns:1fr}.year{padding:28px 0 10px}.entries{border-left:0}.item{padding:22px 0}.footer-inner{flex-direction:column}}
-.brand{display:inline-flex;align-items:center;gap:8px;text-decoration:none;flex-shrink:0}.brand .masthead-logo{width:34px;height:34px;mask-image:none;-webkit-mask-image:none;opacity:1}.brand-initials{font-family:"Libre Caslon Text",Georgia,serif;font-size:23px;letter-spacing:.045em;color:#faf6ef}@media(max-width:600px){.brand .masthead-logo{width:26px;height:26px}.brand-initials{font-size:18px}}</style>
-<link rel="stylesheet" href="/assets/civic-deco.css?v=13"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="/assets/civic-deco.css?v=17"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
 <script src="/assets/navigation.js?v=1" defer></script>
 </head>
 <body class="archive-page">
 <header class="subpage archive-header"><div class="masthead"><a class="brand" href="/" aria-label="Cody Ares Baynori home"><img class="approved-lockup" src="/assets/cab-approved.png" alt="C·A·B" width="2048" height="653"></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav id="site-nav" aria-label="Main navigation"><ul><li><a href="/about/">About</a></li><li><a href="/writing/" aria-current="page">Writing</a></li><li><a href="/connect/">Connect</a></li></ul></nav></div><div class="wrap page-title">
-    <div class="eyebrow">Writing &amp; Research</div>
     <h1>Writing</h1><div class="hero-rule"></div>
-    <p class="hero-copy">Published commentary, research, and other selected work. Bylined pieces and substantive contributions are labeled clearly, and any work hosted here before publication will be marked <strong>Unpublished</strong>.</p>
   </div>
 <div class="hero-ornament" aria-hidden="true"><img src="/assets/deco-hero-divider.svg?v=9" alt=""><img class="ornament-star" src="/assets/star-approved.png" alt=""></div></header>
 
 <main class="archive">
 <div class="wrap">
-  <div class="archive-head">
-    <div>
-      <h2>Archive</h2>
-      <p>Published work, research contributions, and selected writing in one growing catalogue.</p>
-    </div>
-    <div class="filters" role="group" aria-label="Filter writing">
+  <div class="filters" hidden role="group" aria-label="Filter writing">
       <button class="filter active" aria-pressed="true" data-filter="all">All</button>
       <button class="filter" aria-pressed="false" data-filter="research">Research</button>
       <button class="filter" aria-pressed="false" data-filter="opinion">Opinion</button>
       <button class="filter" aria-pressed="false" data-filter="other">Other</button>
     </div>
-  </div>
-
-  <section class="year-block" data-year-block>
-    <div class="year">2026</div>
-    <div class="entries">
-      <article class="item" data-type="research">
-        <div class="meta"><span class="role">Contributor</span><span class="dot">•</span><span>Georgetown University Center on Education and the Workforce</span><span class="dot">•</span><span>Postsecondary Value Series</span></div>
-        <h3 class="title"><a href="https://cew.georgetown.edu/wp-content/uploads/cew-postsecondary_value-state_guide.pdf" target="_blank" rel="noopener">A Framework for Assessing the Value of Postsecondary Education and Training: State Guidance</a></h3>
+  <div class="entries">
+    <article class="item" data-type="research">
+        <div class="meta"><span class="role">Contributor</span><span class="dot" aria-hidden="true"> · </span><span>Georgetown University Center on Education and the Workforce</span><span class="dot" aria-hidden="true"> · </span><span>Postsecondary Value Series</span></div>
+        <h2 class="title"><a href="https://cew.georgetown.edu/wp-content/uploads/cew-postsecondary_value-state_guide.pdf" target="_blank" rel="noopener">A Framework for Assessing the Value of Postsecondary Education and Training: State Guidance</a></h2>
         <p class="desc">Acknowledged by the authors for research support on Report 3 in the Postsecondary Value Series.</p>
-        <div class="action"><a href="https://cew.georgetown.edu/wp-content/uploads/cew-postsecondary_value-state_guide.pdf" target="_blank" rel="noopener">Read report ↗</a></div>
       </article>
-      <article class="item" data-type="opinion">
-        <div class="meta"><span class="role">Author</span><span class="dot">•</span><span>The Hoya</span><span class="dot">•</span><span>Viewpoint</span></div>
-        <h3 class="title"><a href="https://thehoya.com/opinion/viewpoint-create-questbridge-partnership-at-gu/" target="_blank" rel="noopener">Create QuestBridge Partnership at GU</a></h3>
+    <article class="item" data-type="opinion">
+        <div class="meta"><span class="role">Author</span><span class="dot" aria-hidden="true"> · </span><span>The Hoya</span><span class="dot" aria-hidden="true"> · </span><span>Viewpoint</span></div>
+        <h2 class="title"><a href="https://thehoya.com/opinion/viewpoint-create-questbridge-partnership-at-gu/" target="_blank" rel="noopener">Create QuestBridge Partnership at GU</a></h2>
         <p class="desc">An argument for Georgetown to build a formal QuestBridge partnership and expand access for high-achieving students from low-income backgrounds.</p>
-        <div class="action"><a href="https://thehoya.com/opinion/viewpoint-create-questbridge-partnership-at-gu/" target="_blank" rel="noopener">Read at The Hoya ↗</a></div>
       </article>
-      <article class="item" data-type="opinion">
-        <div class="meta"><span class="role">Author</span><span class="dot">•</span><span>LinkNKY</span><span class="dot">•</span><span>Opinion</span></div>
-        <h3 class="title"><a href="https://linknky.com/opinion/2026/01/06/opinion-massie-in-the-national-spotlight-should-northern-kentucky-lend-him-a-hand/" target="_blank" rel="noopener">Massie in the national spotlight — should Northern Kentucky lend him a hand?</a></h3>
+    <article class="item" data-type="opinion">
+        <div class="meta"><span class="role">Author</span><span class="dot" aria-hidden="true"> · </span><span>LinkNKY</span><span class="dot" aria-hidden="true"> · </span><span>Opinion</span></div>
+        <h2 class="title"><a href="https://linknky.com/opinion/2026/01/06/opinion-massie-in-the-national-spotlight-should-northern-kentucky-lend-him-a-hand/" target="_blank" rel="noopener">Massie in the national spotlight — should Northern Kentucky lend him a hand?</a></h2>
         <p class="desc">On national visibility, local leverage, and whether political attention has produced meaningful benefits for Northern Kentucky.</p>
-        <div class="action"><a href="https://linknky.com/opinion/2026/01/06/opinion-massie-in-the-national-spotlight-should-northern-kentucky-lend-him-a-hand/" target="_blank" rel="noopener">Read at LinkNKY ↗</a></div>
       </article>
-      <article class="item" data-type="opinion">
-        <div class="meta"><span class="role">Author</span><span class="dot">•</span><span>Louisville Courier Journal</span><span class="dot">•</span><span>Opinion</span></div>
-        <h3 class="title"><a href="https://www.courier-journal.com/story/opinion/contributors/2026/02/15/governor-beshear-kentucky-mcconnell-washington-senate-democrats/88266751007/" target="_blank" rel="noopener">Beshear as president is Kentucky's best chance to gain leverage</a></h3>
+    <article class="item" data-type="opinion">
+        <div class="meta"><span class="role">Author</span><span class="dot" aria-hidden="true"> · </span><span>Louisville Courier Journal</span><span class="dot" aria-hidden="true"> · </span><span>Opinion</span></div>
+        <h2 class="title"><a href="https://www.courier-journal.com/story/opinion/contributors/2026/02/15/governor-beshear-kentucky-mcconnell-washington-senate-democrats/88266751007/" target="_blank" rel="noopener">Beshear as president is Kentucky's best chance to gain leverage</a></h2>
         <p class="desc">A case for thinking about a national Beshear candidacy through Kentucky's political leverage and place in national Democratic strategy.</p>
-        <div class="action"><a href="https://www.courier-journal.com/story/opinion/contributors/2026/02/15/governor-beshear-kentucky-mcconnell-washington-senate-democrats/88266751007/" target="_blank" rel="noopener">Read at Courier Journal ↗</a></div>
       </article>
-      <article class="item" data-type="research">
-        <div class="meta"><span class="role">Contributor</span><span class="dot">•</span><span>Georgetown CEW</span><span class="dot">•</span><span>Research Report</span></div>
-        <h3 class="title"><a href="https://cew.georgetown.edu/wp-content/uploads/cew-from_mann_to_markets-fr.pdf" target="_blank" rel="noopener">From Mann to Markets: Evolving Ideas About the Value of Postsecondary Education and Training to Individuals and Society</a></h3>
+    <article class="item" data-type="research">
+        <div class="meta"><span class="role">Contributor</span><span class="dot" aria-hidden="true"> · </span><span>Georgetown CEW</span><span class="dot" aria-hidden="true"> · </span><span>Research Report</span></div>
+        <h2 class="title"><a href="https://cew.georgetown.edu/wp-content/uploads/cew-from_mann_to_markets-fr.pdf" target="_blank" rel="noopener">From Mann to Markets: Evolving Ideas About the Value of Postsecondary Education and Training to Individuals and Society</a></h2>
         <p class="desc">A contribution to Georgetown University's Center on Education and the Workforce Postsecondary Value Series.</p>
-        <div class="action"><a href="https://cew.georgetown.edu/wp-content/uploads/cew-from_mann_to_markets-fr.pdf" target="_blank" rel="noopener">Read report ↗</a></div>
       </article>
-    </div>
-  </section>
-
-  <section class="year-block" data-year-block>
-    <div class="year">2022</div>
-    <div class="entries">
-      <article class="item" data-type="opinion">
-        <div class="meta"><span class="role">Author</span><span class="dot">•</span><span>NKyTribune</span><span class="dot">•</span><span>Commentary</span></div>
-        <h3 class="title"><a href="https://nkytribune.com/2022/08/cody-ares-baynori-thomas-massie-does-not-represent-northern-kentucky-change-is-needed/" target="_blank" rel="noopener">Thomas Massie does not represent Northern Kentucky; change is needed</a></h3>
+    <article class="item" data-type="opinion">
+        <div class="meta"><span class="role">Author</span><span class="dot" aria-hidden="true"> · </span><span>NKyTribune</span><span class="dot" aria-hidden="true"> · </span><span>Commentary</span></div>
+        <h2 class="title"><a href="https://nkytribune.com/2022/08/cody-ares-baynori-thomas-massie-does-not-represent-northern-kentucky-change-is-needed/" target="_blank" rel="noopener">Thomas Massie does not represent Northern Kentucky; change is needed</a></h2>
         <p class="desc">Commentary on representation, constituent interests, and congressional performance in Kentucky's 4th District.</p>
-        <div class="action"><a href="https://nkytribune.com/2022/08/cody-ares-baynori-thomas-massie-does-not-represent-northern-kentucky-change-is-needed/" target="_blank" rel="noopener">Read at NKyTribune ↗</a></div>
       </article>
-      <article class="item" data-type="other">
-        <div class="meta"><span class="role">Author</span><span class="dot">•</span><span>LGBTQ+ Victory Institute</span><span class="dot">•</span><span>Essay</span></div>
-        <h3 class="title"><a href="https://victoryinstitute.org/a-seat-at-the-table-cody-ares-baynori/" target="_blank" rel="noopener">A Seat at the Table</a></h3>
+    <article class="item" data-type="other">
+        <div class="meta"><span class="role">Author</span><span class="dot" aria-hidden="true"> · </span><span>LGBTQ+ Victory Institute</span><span class="dot" aria-hidden="true"> · </span><span>Essay</span></div>
+        <h2 class="title"><a href="https://victoryinstitute.org/a-seat-at-the-table-cody-ares-baynori/" target="_blank" rel="noopener">A Seat at the Table</a></h2>
         <p class="desc">A personal essay about belonging, representation, identity, and working inside political institutions.</p>
-        <div class="action"><a href="https://victoryinstitute.org/a-seat-at-the-table-cody-ares-baynori/" target="_blank" rel="noopener">Read at Victory Institute ↗</a></div>
       </article>
-      <article class="item" data-type="other">
-        <div class="meta"><span class="role">Author</span><span class="dot">•</span><span>LGBTQ+ Victory Institute</span><span class="dot">•</span><span>Essay</span></div>
-        <h3 class="title"><a href="https://victoryinstitute.org/blog/101-speechwriters-cody-baynori/" target="_blank" rel="noopener">101 Speechwriters</a></h3>
+    <article class="item" data-type="other">
+        <div class="meta"><span class="role">Author</span><span class="dot" aria-hidden="true"> · </span><span>LGBTQ+ Victory Institute</span><span class="dot" aria-hidden="true"> · </span><span>Essay</span></div>
+        <h2 class="title"><a href="https://victoryinstitute.org/blog/101-speechwriters-cody-baynori/" target="_blank" rel="noopener">101 Speechwriters</a></h2>
         <p class="desc">A reflection on speechwriting, political communication, mentorship, and finding a sense of purpose in public life.</p>
-        <div class="action"><a href="https://victoryinstitute.org/blog/101-speechwriters-cody-baynori/" target="_blank" rel="noopener">Read at Victory Institute ↗</a></div>
       </article>
-      <article class="item" data-type="other">
-        <div class="meta"><span class="role">Author</span><span class="dot">•</span><span>LGBTQ+ Victory Institute</span><span class="dot">•</span><span>Essay</span></div>
-        <h3 class="title"><a href="https://victoryinstitute.org/people-and-public-service-cody-baynori/" target="_blank" rel="noopener">People and Public Service</a></h3>
+    <article class="item" data-type="other">
+        <div class="meta"><span class="role">Author</span><span class="dot" aria-hidden="true"> · </span><span>LGBTQ+ Victory Institute</span><span class="dot" aria-hidden="true"> · </span><span>Essay</span></div>
+        <h2 class="title"><a href="https://victoryinstitute.org/people-and-public-service-cody-baynori/" target="_blank" rel="noopener">People and Public Service</a></h2>
         <p class="desc">A reflection on public service, bureaucracy, representation, and keeping individual people at the center of government work.</p>
-        <div class="action"><a href="https://victoryinstitute.org/people-and-public-service-cody-baynori/" target="_blank" rel="noopener">Read at Victory Institute ↗</a></div>
       </article>
-      <article class="item" data-type="other">
-        <div class="meta"><span class="role">Author</span><span class="dot">•</span><span>Visual Verse</span><span class="dot">•</span><span>Poetry</span></div>
-        <h3 class="title"><a href="https://visualverse.org/images/wangari-maathai-internationale-schule/" target="_blank" rel="noopener">Made by Nature</a></h3>
+    <article class="item" data-type="other">
+        <div class="meta"><span class="role">Author</span><span class="dot" aria-hidden="true"> · </span><span>Visual Verse</span><span class="dot" aria-hidden="true"> · </span><span>Poetry</span></div>
+        <h2 class="title"><a href="https://visualverse.org/images/wangari-maathai-internationale-schule/" target="_blank" rel="noopener">Made by Nature</a></h2>
         <p class="desc">Poem published in <em>Visual Verse: An Anthology of Art and Words</em>, Volume 09, Chapter 09, July 2022.</p>
-        <div class="action"><a href="https://visualverse.org/images/wangari-maathai-internationale-schule/" target="_blank" rel="noopener">Read at Visual Verse ↗</a></div>
       </article>
-      <article class="item" data-type="other">
-        <div class="meta"><span class="role">Contributor</span><span class="dot">•</span><span>Official Belfast Pride Festival Programme</span></div>
-        <h3 class="title"><a href="https://belfastpride.com/wp-content/uploads/2023/07/PwPM2022-148-%C3%97-210-mm-1.pdf" target="_blank" rel="noopener">About Windows</a></h3>
+    <article class="item" data-type="other">
+        <div class="meta"><span class="role">Contributor</span><span class="dot" aria-hidden="true"> · </span><span>Official Belfast Pride Festival Programme</span></div>
+        <h2 class="title"><a href="https://belfastpride.com/wp-content/uploads/2023/07/PwPM2022-148-%C3%97-210-mm-1.pdf" target="_blank" rel="noopener">About Windows</a></h2>
         <p class="desc">Contribution to the 2022 Official Belfast Pride Festival Programme.</p>
-        <div class="action"><a href="https://belfastpride.com/wp-content/uploads/2023/07/PwPM2022-148-%C3%97-210-mm-1.pdf" target="_blank" rel="noopener">Read in Belfast Pride programme ↗</a></div>
       </article>
-    </div>
-  </section>
-
-  <section class="year-block" data-year-block>
-    <div class="year">2021</div>
-    <div class="entries">
-      <article class="item" data-type="other">
-        <div class="meta"><span class="role">Author</span><span class="dot">•</span><span>Global Green Chamber</span><span class="dot">•</span><span>Blog</span></div>
-        <h3 class="title"><a href="https://www.globalgreenchamber.com/the-biden-administrations-approach-to-climate-change/" target="_blank" rel="noopener">The Biden Administration’s Approach to Climate Change</a></h3>
+    <article class="item" data-type="other">
+        <div class="meta"><span class="role">Author</span><span class="dot" aria-hidden="true"> · </span><span>Global Green Chamber</span><span class="dot" aria-hidden="true"> · </span><span>Blog</span></div>
+        <h2 class="title"><a href="https://www.globalgreenchamber.com/the-biden-administrations-approach-to-climate-change/" target="_blank" rel="noopener">The Biden Administration’s Approach to Climate Change</a></h2>
         <p class="desc">A policy explainer on the Biden administration’s early climate agenda, environmental justice commitments, and pressure for more ambitious federal action.</p>
-        <div class="action"><a href="https://www.globalgreenchamber.com/the-biden-administrations-approach-to-climate-change/" target="_blank" rel="noopener">Read at Global Green Chamber ↗</a></div>
       </article>
-    </div>
-  </section>
+  </div>
 </div>
-
 </main>
 
 <footer class="civic-footer"><div class="footer-ornament" aria-hidden="true"><img src="/assets/deco-footer-capitol.svg?v=9" alt=""></div><div class="footer-center"><a class="footer-brand" href="/" aria-label="Cody Ares Baynori home"><img class="approved-lockup" src="/assets/cab-approved.png" alt="C·A·B" width="2048" height="653"></a><div class="footer-links"><span>© 2026 Cody Ares Baynori</span><a href="/connect/">Connect</a><a href="/cv/">CV</a></div></div></footer>
 <script>
+document.querySelector('.filters').hidden=false;
 const buttons=[...document.querySelectorAll('.filter')];
 const items=[...document.querySelectorAll('.item')];
-const blocks=[...document.querySelectorAll('[data-year-block]')];
 buttons.forEach(button=>button.addEventListener('click',()=>{
   buttons.forEach(b=>{
     b.classList.toggle('active', b===button);
@@ -163,7 +103,6 @@ buttons.forEach(button=>button.addEventListener('click',()=>{
   });
   const f=button.dataset.filter;
   items.forEach(item=>{const types=item.dataset.type.split(' ');item.hidden=!(f==='all'||types.includes(f));});
-  blocks.forEach(block=>{block.hidden=!block.querySelector('.item:not([hidden])');});
 }));
 </script>
 </body>
