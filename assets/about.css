@@ -1,0 +1,57 @@
+/* About only. Keep the reading measure independent of the facts column. */
+.profile .bio {max-width:960px;line-height:1.68}
+.bio-row {
+  display:grid;
+  grid-template-columns:minmax(0, 2.25fr) minmax(248px, 1fr);
+  gap:clamp(32px,4vw,52px);
+}
+.bio-row + .bio-row {margin-top:32px}
+.bio-row:first-child + .bio-row {margin-top:clamp(40px,5vw,64px)}
+.bio .campus {margin-top:28px}
+.bio figure figcaption {font-style:italic;line-height:1.45;margin-top:8px}
+.bio-rail {
+  border-left:1px solid #c6ae79;
+  padding-left:clamp(24px,3vw,44px);
+  font-size:.9rem;line-height:1.6;
+  display:grid;align-content:start;gap:32px;
+}
+.interior .bio-rail h2 {
+  font:500 .775rem/1.45 Arial,sans-serif;
+  color:var(--deco-oxblood);letter-spacing:.13em;
+  text-transform:uppercase;margin:3px 0 12px;
+}
+.interior .bio-rail h2::after,.interior .bio .consulting h2::after {display:none}
+.bio-rail ul {list-style:none;padding:0;margin:0}
+.service li+li {margin-top:1em}
+.bio-rail nav a {
+  display:flex;justify-content:space-between;align-items:center;
+  gap:8px;min-height:44px;border-top:1px solid #d6c49d;text-decoration:none;
+}
+.bio-rail nav a:last-child {border-bottom:1px solid #d6c49d}
+.bio-rail nav a::after {content:"→";font-family:serif}
+.bio-rail nav a:is(:hover,:focus-visible) {text-decoration:underline}
+.service-photos {display:grid;grid-template-columns:38fr 62fr;gap:12px}
+.service-photos picture {display:block}
+.bio .service-photos img {object-fit:cover}
+.service-photos figure:first-child img {aspect-ratio:38/44}
+.service-photos figure:last-child img {aspect-ratio:62/44}
+.biography .bio #work {margin-top:32px}
+.bio-row.consulting {margin-top:48px;border-top:1px solid var(--line-gold);padding-top:32px;align-items:center}
+.interior .bio .consulting h2 {text-align:left;margin-bottom:16px}
+.bio .profile-actions {margin:0;justify-self:end}
+@media (max-width:850px) {
+  .profile .bio {max-width:640px}
+  .bio-row {grid-template-columns:minmax(0,1fr);gap:28px}
+  .bio-rail {grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding-left:20px}
+  .bio-rail.service {display:block}
+  .service ul {display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .service li+li {margin:0}
+  .bio .profile-actions {justify-self:start}
+}
+@media (max-width:560px) {
+  .bio-rail {grid-template-columns:1fr;gap:20px}
+  .service ul {grid-template-columns:1fr;gap:10px}
+  .service-photos {grid-template-columns:1fr;gap:22px}
+  .bio .service-photos figure img {aspect-ratio:auto}
+  .bio .service-photos figure:first-child img {aspect-ratio:5/4;object-position:center 29%}
+}
