@@ -71,12 +71,12 @@
 .archive-header .page-title {position:relative;min-height:clamp(208px,17vw,260px);align-content:center}
 .lecture-art {
   position:absolute;inset:38px 0 0;overflow:hidden;pointer-events:none;z-index:-1;
-  mask-image:linear-gradient(transparent 0%,rgba(0,0,0,.08) 8%,#000 32%,#000 100%);
+  mask-image:linear-gradient(transparent,rgba(0,0,0,.05) 5%,rgba(0,0,0,.48) 13%,rgba(0,0,0,.94) 23%,#000 31%,#000 88%,rgba(0,0,0,.8));
 }
 .lecture-art img {
-  position:absolute;bottom:0;left:calc(50% - min(6vw,90px));width:min(60%,760px);
-  height:100%;object-fit:cover;object-position:50% 38%;opacity:.9;
-  mask-image:linear-gradient(to right,transparent,rgba(0,0,0,.14) 8%,rgba(0,0,0,.93) 25%,#000 33%,rgba(0,0,0,.62) 54%,rgba(0,0,0,.24) 76%,transparent 100%);
+  position:absolute;bottom:0;left:calc(50% - min(14vw,180px));width:min(70%,860px);
+  height:100%;object-fit:cover;object-position:50% 18%;opacity:.95;
+  mask-image:linear-gradient(to right,transparent 4%,rgba(0,0,0,.04) 12%,rgba(0,0,0,.24) 21%,rgba(0,0,0,.73) 31%,#000 39%,#000 44%,rgba(0,0,0,.82) 49%,rgba(0,0,0,.43) 57%,rgba(0,0,0,.24) 67%,rgba(0,0,0,.07) 82%,transparent 97%);
 }
 @media(max-width:960px) {
  .public-photos {max-width:740px;grid-template-columns:1fr 1fr;grid-template-areas:"carper hassan" "bragg vilsack";row-gap:26px}
@@ -84,7 +84,7 @@
 }
 @media(max-width:850px) {
  .archive-header .page-title {display:grid;min-height:180px;width:calc(100% - 44px)}
- .lecture-art img {left:41%;width:66%;object-position:40% 38%}
+ .lecture-art img {left:33%;width:74%;object-position:40% 13%}
  .profile-actions { gap:10px; }
 }
 @media(max-width:680px) {
@@ -92,7 +92,7 @@
  .archive-header .page-title {min-height:155px}
 
  .archive-header .page-title h1 {position:relative;z-index:1}
- .lecture-art img {left:43%;width:68%;object-position:32% 35%}
+ .lecture-art img {left:36%;width:76%;object-position:42% 14%}
  .profile-opening {display:flex;flex-direction:column}
  .profile-opening>p:first-of-type {order:-1}
  .profile .archive-print {float:none;width:min(62%,190px);margin:22px auto 6px}
