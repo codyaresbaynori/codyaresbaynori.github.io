@@ -21,65 +21,152 @@
 <link rel="stylesheet" href="/assets/civic-deco.css?v=19"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
 <script src="/assets/navigation.js?v=2" defer></script>
 <link rel="stylesheet" href="/assets/editorial-photos.css?v=6">
+<style>
+.archive-header blockquote {
+  margin:17px 0 0; max-width:54%; color:#f7e6bd;
+  font:400 clamp(16px,1.3vw,18px)/1.45 var(--deco-serif); text-wrap:balance;
+}
+.archive { background:var(--cream); padding-top:clamp(32px,3.6vw,52px) }
+.archive>.wrap { width:min(1064px,calc(100% - 80px)) }
+.entries { border-top:1px solid #c6ad78 }
+.entries h2 { margin:0; border-bottom:1px solid #c6ad78 }
+.publication {
+  display:grid; grid-template-columns:234px minmax(0,1fr); align-items:center;
+  gap:32px; padding:14px 0 13px; text-decoration:none;
+  font:400 28px/1.16 var(--deco-display); overflow-wrap:anywhere;
+}
+.publisher {
+  display:grid; grid-template-columns:1fr 46px; align-items:center;
+  min-height:72px; padding:9px 0 9px 5px; text-align:center;
+  font:400 12.5px/1.28 var(--deco-serif); letter-spacing:.052em; text-transform:uppercase;
+  background:var(--deco-oxblood); color:#fff1d2; border:1px solid var(--gold);
+  outline:1px solid var(--gold); outline-offset:-5px;
+}
+.publisher svg { width:100%; height:28px; border-left:1px solid var(--gold); color:#f3d791 }
+.publication:is(:hover,:focus-visible) { color:var(--deco-oxblood) }
+.publication:is(:hover,:focus-visible) .publisher { background:#843535 }
+@media(max-width:850px) {
+  .archive>.wrap { width:calc(100% - 44px) }
+  .publication { gap:22px; font-size:25px }
+}
+@media(max-width:680px) {
+  .archive-header { --title-height:210px }
+  .archive-header blockquote { max-width:61%; font-size:15px; margin-top:12px }
+  .archive-header .header-photo img { left:82% }
+  .archive-header .header-photo::after {
+    background:linear-gradient(90deg,var(--deep) 36%,rgba(18,26,40,.8) 55%,transparent 74%);
+  }
+  .publication { grid-template-columns:minmax(0,1fr); gap:12px; padding:20px 0 }
+  .publisher { width:min(100%,218px); min-height:64px; font-size:11.5px; padding-block:8px }
+}
+</style>
 </head>
 <body class="archive-page">
 <header class="subpage photo-header archive-header"><div class="masthead"><a class="brand" href="/" aria-label="Cody Ares Baynori home"><img class="approved-lockup" src="/assets/cab-approved.png" alt="C·A·B" width="2048" height="653"></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Open menu</button><nav id="site-nav" aria-label="Main navigation"><ul><li><a href="/about/">About</a></li><li><a href="/writing/" aria-current="page">Writing</a></li><li><a href="/connect/">Connect</a></li></ul></nav></div><div class="header-photo presentation"><img src="/assets/photos/cody-ares-baynori-research-presentation.webp" width="1179" height="760" fetchpriority="high" alt="Cody Ares Baynori presenting research on democratic institutions."></div>
 <div class="wrap page-title">
     <h1>Writing</h1><div class="hero-rule"></div>
+    <blockquote>“Integrity is accountability to the people you represent.”</blockquote>
   </div>
 <div class="hero-ornament" aria-hidden="true"><img src="/assets/deco-hero-divider.svg?v=9" alt=""><img class="ornament-star" src="/assets/star-approved.png" alt=""></div></header>
 
 <main class="archive">
 <div class="wrap">
   <div class="entries">
-    <article class="item">
-        <h2 class="title"><a href="https://cew.georgetown.edu/wp-content/uploads/cew-postsecondary_value-state_guide.pdf" target="_blank" rel="noopener">A Framework for Assessing the Value of Postsecondary Education and Training: State Guidance</a></h2>
-        <div class="meta">Georgetown CEW · Research support</div>
+    <article>
+      <h2><a class="publication" href="https://www.courier-journal.com/story/opinion/contributors/2026/02/15/governor-beshear-kentucky-mcconnell-washington-senate-democrats/88266751007/" target="_blank" rel="noopener">
+        <span class="publisher"><span>The Courier<br>Journal</span>
+          <svg aria-hidden="true" viewBox="0 0 46 28"><path d="M17 20 29 8H17M29 8v12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </span>
+        <span>Beshear as president is Kentucky’s best chance to gain leverage</span>
+      </a></h2>
     </article>
-    <article class="item">
-        <h2 class="title"><a href="https://thehoya.com/opinion/viewpoint-create-questbridge-partnership-at-gu/" target="_blank" rel="noopener">Create QuestBridge Partnership at GU</a></h2>
-        <div class="meta">The Hoya</div>
+    <article>
+      <h2><a class="publication" href="https://thehoya.com/opinion/viewpoint-create-questbridge-partnership-at-gu/" target="_blank" rel="noopener">
+        <span class="publisher"><span>The Hoya</span>
+          <svg aria-hidden="true" viewBox="0 0 46 28"><path d="M17 20 29 8H17M29 8v12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </span>
+        <span>Create QuestBridge Partnership at GU</span>
+      </a></h2>
     </article>
-    <article class="item">
-        <h2 class="title"><a href="https://linknky.com/opinion/2026/01/06/opinion-massie-in-the-national-spotlight-should-northern-kentucky-lend-him-a-hand/" target="_blank" rel="noopener">Massie in the national spotlight — should Northern Kentucky lend him a hand?</a></h2>
-        <div class="meta">LINK nky</div>
+    <article>
+      <h2><a class="publication" href="https://cew.georgetown.edu/wp-content/uploads/cew-postsecondary_value-state_guide.pdf" target="_blank" rel="noopener">
+        <span class="publisher"><span>Georgetown CEW</span>
+          <svg aria-hidden="true" viewBox="0 0 46 28"><path d="M17 20 29 8H17M29 8v12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </span>
+        <span>A Framework for Assessing the Value of Postsecondary Education and Training: State Guidance</span>
+      </a></h2>
     </article>
-    <article class="item">
-        <h2 class="title"><a href="https://www.courier-journal.com/story/opinion/contributors/2026/02/15/governor-beshear-kentucky-mcconnell-washington-senate-democrats/88266751007/" target="_blank" rel="noopener">Beshear as president is Kentucky’s best chance to gain leverage</a></h2>
-        <div class="meta">The Courier Journal</div>
+    <article>
+      <h2><a class="publication" href="https://victoryinstitute.org/people-and-public-service-cody-baynori/" target="_blank" rel="noopener">
+        <span class="publisher"><span>LGBTQ+ Victory<br>Institute</span>
+          <svg aria-hidden="true" viewBox="0 0 46 28"><path d="M17 20 29 8H17M29 8v12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </span>
+        <span>People and Public Service</span>
+      </a></h2>
     </article>
-    <article class="item">
-        <h2 class="title"><a href="https://cew.georgetown.edu/wp-content/uploads/cew-from_mann_to_markets-fr.pdf" target="_blank" rel="noopener">From Mann to Markets: Evolving Ideas About the Value of Postsecondary Education and Training to Individuals and Society</a></h2>
-        <div class="meta">Georgetown CEW · Contributor</div>
+    <article>
+      <h2><a class="publication" href="https://linknky.com/opinion/2026/01/06/opinion-massie-in-the-national-spotlight-should-northern-kentucky-lend-him-a-hand/" target="_blank" rel="noopener">
+        <span class="publisher"><span>LINK nky</span>
+          <svg aria-hidden="true" viewBox="0 0 46 28"><path d="M17 20 29 8H17M29 8v12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </span>
+        <span>Massie in the national spotlight — should Northern Kentucky lend him a hand?</span>
+      </a></h2>
     </article>
-    <article class="item">
-        <h2 class="title"><a href="https://nkytribune.com/2022/08/cody-ares-baynori-thomas-massie-does-not-represent-northern-kentucky-change-is-needed/" target="_blank" rel="noopener">Thomas Massie does not represent Northern Kentucky; change is needed</a></h2>
-        <div class="meta">NKyTribune</div>
+    <article>
+      <h2><a class="publication" href="https://victoryinstitute.org/blog/101-speechwriters-cody-baynori/" target="_blank" rel="noopener">
+        <span class="publisher"><span>LGBTQ+ Victory<br>Institute</span>
+          <svg aria-hidden="true" viewBox="0 0 46 28"><path d="M17 20 29 8H17M29 8v12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </span>
+        <span>101 Speechwriters</span>
+      </a></h2>
     </article>
-    <article class="item">
-        <h2 class="title"><a href="https://victoryinstitute.org/a-seat-at-the-table-cody-ares-baynori/" target="_blank" rel="noopener">A Seat at the Table</a></h2>
-        <div class="meta">LGBTQ+ Victory Institute</div>
+    <article>
+      <h2><a class="publication" href="https://www.globalgreenchamber.com/the-biden-administrations-approach-to-climate-change/" target="_blank" rel="noopener">
+        <span class="publisher"><span>Global Green<br>Chamber</span>
+          <svg aria-hidden="true" viewBox="0 0 46 28"><path d="M17 20 29 8H17M29 8v12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </span>
+        <span>The Biden Administration’s Approach to Climate Change</span>
+      </a></h2>
     </article>
-    <article class="item">
-        <h2 class="title"><a href="https://victoryinstitute.org/blog/101-speechwriters-cody-baynori/" target="_blank" rel="noopener">101 Speechwriters</a></h2>
-        <div class="meta">LGBTQ+ Victory Institute</div>
-        <p class="desc">At least once a week during my internship, I crossed Capitol Hill to have coffee with a speechwriter.</p>
+    <article>
+      <h2><a class="publication" href="https://cew.georgetown.edu/wp-content/uploads/cew-from_mann_to_markets-fr.pdf" target="_blank" rel="noopener">
+        <span class="publisher"><span>Georgetown CEW</span>
+          <svg aria-hidden="true" viewBox="0 0 46 28"><path d="M17 20 29 8H17M29 8v12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </span>
+        <span>From Mann to Markets: Evolving Ideas About the Value of Postsecondary Education and Training to Individuals and Society</span>
+      </a></h2>
     </article>
-    <article class="item">
-        <h2 class="title"><a href="https://victoryinstitute.org/people-and-public-service-cody-baynori/" target="_blank" rel="noopener">People and Public Service</a></h2>
-        <div class="meta">LGBTQ+ Victory Institute</div>
+    <article>
+      <h2><a class="publication" href="https://victoryinstitute.org/a-seat-at-the-table-cody-ares-baynori/" target="_blank" rel="noopener">
+        <span class="publisher"><span>LGBTQ+ Victory<br>Institute</span>
+          <svg aria-hidden="true" viewBox="0 0 46 28"><path d="M17 20 29 8H17M29 8v12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </span>
+        <span>A Seat at the Table</span>
+      </a></h2>
     </article>
-    <article class="item">
-        <h2 class="title"><a href="https://visualverse.org/images/wangari-maathai-internationale-schule/" target="_blank" rel="noopener">Made by Nature</a></h2>
-        <div class="meta">Visual Verse</div>
+    <article>
+      <h2><a class="publication" href="https://nkytribune.com/2022/08/cody-ares-baynori-thomas-massie-does-not-represent-northern-kentucky-change-is-needed/" target="_blank" rel="noopener">
+        <span class="publisher"><span>NKyTribune</span>
+          <svg aria-hidden="true" viewBox="0 0 46 28"><path d="M17 20 29 8H17M29 8v12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </span>
+        <span>Thomas Massie does not represent Northern Kentucky; change is needed</span>
+      </a></h2>
     </article>
-    <article class="item">
-        <h2 class="title"><a href="https://belfastpride.com/wp-content/uploads/2023/07/PwPM2022-148-%C3%97-210-mm-1.pdf" target="_blank" rel="noopener">About Windows</a></h2>
-        <div class="meta">Official Belfast Pride Festival Programme · Contributor</div>
+    <article>
+      <h2><a class="publication" href="https://belfastpride.com/wp-content/uploads/2023/07/PwPM2022-148-%C3%97-210-mm-1.pdf" target="_blank" rel="noopener">
+        <span class="publisher"><span>Official Belfast<br>Pride Festival<br>Programme</span>
+          <svg aria-hidden="true" viewBox="0 0 46 28"><path d="M17 20 29 8H17M29 8v12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </span>
+        <span>About Windows</span>
+      </a></h2>
     </article>
-    <article class="item">
-        <h2 class="title"><a href="https://www.globalgreenchamber.com/the-biden-administrations-approach-to-climate-change/" target="_blank" rel="noopener">The Biden Administration’s Approach to Climate Change</a></h2>
-        <div class="meta">Global Green Chamber</div>
+    <article>
+      <h2><a class="publication" href="https://visualverse.org/images/wangari-maathai-internationale-schule/" target="_blank" rel="noopener">
+        <span class="publisher"><span>Visual Verse</span>
+          <svg aria-hidden="true" viewBox="0 0 46 28"><path d="M17 20 29 8H17M29 8v12" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </span>
+        <span>Made by Nature</span>
+      </a></h2>
     </article>
   </div>
 </div>
