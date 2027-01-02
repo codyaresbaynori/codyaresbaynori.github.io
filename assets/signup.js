@@ -25,7 +25,7 @@
       form.reset();
       status.textContent = 'Thanks. Your request to join the email list has been received.';
     } catch {
-      status.textContent = 'We couldn’t confirm your signup. Please try again or email contact@codyaresbaynori.com.';
+      status.textContent = 'Your signup couldn’t be confirmed. Please try again or email contact@codyaresbaynori.com.';
     } finally {
       clearTimeout(timeout);
       form.elements.email.readOnly = false;

@@ -29,13 +29,13 @@
       const response=await fetch(form.action,{method:"POST",body,headers:{Accept:"application/json"},signal:controller.signal});
       const result=await response.json();
       if(!response.ok||result?.ok===false||result?.error||(Array.isArray(result?.errors)&&result.errors.length)||result?.success===false){
-        status.textContent=response.status===429?"Too many submissions. Please try again later.":"We couldn’t confirm that your message went through. Please try again or email contact@codyaresbaynori.com.";
+        status.textContent=response.status===429?"Too many submissions. Please try again later.":"Your message may not have gone through. Please try again or email contact@codyaresbaynori.com.";
         return;
       }
       status.textContent="Message submitted. Opening confirmation…";
       window.location.assign("/connect/thanks/");navigating=true;
     }catch(error){
-      status.textContent="We couldn’t confirm that your message went through. Please try again or email contact@codyaresbaynori.com.";
+      status.textContent="Your message may not have gone through. Please try again or email contact@codyaresbaynori.com.";
     }finally{clearTimeout(timer);if(!navigating)reset()}
   });
   window.addEventListener("pageshow",event=>{if(event.persisted){reset();status.textContent=""}});
