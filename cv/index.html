@@ -39,26 +39,28 @@
     .contact a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(201,168,76,.65)}
     section{margin-top:34px}
     h2{font-family:"Josefin Sans",sans-serif;text-transform:uppercase;letter-spacing:.13em;font-size:13px;color:var(--navy-dark);margin:0 0 16px;padding-bottom:8px;border-bottom:1.5px solid var(--navy-dark)}
-    .entry{display:grid;grid-template-columns:145px 1fr;gap:18px;margin:0 0 12px}
-    .date{font-size:16px;color:#353535;white-space:nowrap}
-    .role{font-weight:600}
+    .entry{display:grid;grid-template-columns:10.5rem minmax(0,1fr);gap:24px;margin:0 0 12px}
+    .date{font-size:16px;color:#353535;white-space:normal;overflow-wrap:anywhere;text-wrap:balance}
+    .role{font-weight:700}
+    .entry>div{min-width:0}
+    .role~.sub{margin-top:.25em}
     .sub{font-size:16px;font-style:italic;color:#3d3d3d}
     .compact .entry{margin-bottom:8px}
-    .methods .entry{grid-template-columns:145px 1fr}
+    .methods .date{font-weight:700}
     .note{margin-top:46px;border-top:1px solid rgba(26,35,56,.22);padding-top:16px;color:var(--muted);font-size:14px;text-align:center}
-    @media(max-width:720px){
+    @media screen and (max-width:720px){
       .bar{padding:11px 16px}.masthead-logo{height:32px}.actions .btn:first-child{display:none}
       main{padding:38px 20px 60px}h1{font-size:34px}.contact{font-size:15px}
-      .entry,.methods .entry{grid-template-columns:1fr;gap:1px;margin-bottom:16px}.date{font-weight:500;color:#5a5a5a}
+      .entry{grid-template-columns:minmax(0,1fr);gap:4px;margin-bottom:16px}.date{font-weight:500;color:#5a5a5a}
     }
     @media print{
       .bar{display:none}body{background:#fff;font-size:11pt}main{max-width:none;padding:0}
-      h1{font-size:25pt}h2{font-size:9pt}.entry{grid-template-columns:1.22in 1fr;gap:.15in;margin-bottom:.06in}
+      h1{font-size:25pt}h2{font-size:9pt}.entry{grid-template-columns:1.35in minmax(0,1fr);gap:.17in;margin-bottom:.06in}
       .date,.sub{font-size:9.5pt}section{margin-top:.22in}.note{display:none}
       @page{margin:.55in}
     }
   .brand{display:inline-flex;align-items:center;gap:8px;text-decoration:none;flex-shrink:0}.brand .masthead-logo{width:34px;height:34px;mask-image:none;-webkit-mask-image:none;opacity:1}.brand-initials{font-family:"Libre Caslon Text",Georgia,serif;font-size:23px;letter-spacing:.045em;color:#faf6ef}@media(max-width:600px){.brand .masthead-logo{width:26px;height:26px}.brand-initials{font-size:18px}}</style>
-<link rel="stylesheet" href="/assets/civic-deco.css?v=17"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap"></head>
+<link rel="stylesheet" href="/assets/civic-deco.css?v=20"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap"></head>
 <body class="cv-page">
   <header class="bar">
     <a class="brand" href="/" aria-label="Cody Ares Baynori home"><img class="approved-lockup" src="/assets/cab-approved.png" alt="C·A·B" width="2048" height="653"></a>

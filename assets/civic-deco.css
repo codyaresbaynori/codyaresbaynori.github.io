@@ -435,3 +435,10 @@ footer.civic-footer{border-top-color:transparent}
 @media(min-width:851px){
   .home .hero-portrait{mask-image:linear-gradient(#000 91%,rgba(0,0,0,.92))}
 }
+
+/* Selective emphasis against paper and the navy issue panel. */
+.about-copy strong, .biography .bio p strong, .issue-detail strong {
+  font-weight:700;
+  color:var(--deco-oxblood);
+}
+.issue-panel .issue-detail strong {color:#f2cd78}
